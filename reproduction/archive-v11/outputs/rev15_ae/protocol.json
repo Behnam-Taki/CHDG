@@ -1,0 +1,9 @@
+{
+  "state": 2, "frozen_input": "upload/model_#2", "document_n_per_collection": 100,
+  "collections": "Regenerate all 32 original screen collections from their retained seeds and paths. Require matching text-ordered SHA256 digests, document and character counts before scoring.",
+  "directions": "Use all 16 source leaves and all 16 target leaves. Source is always group 0. Distinct targets use group 0, same-leaf controls use group 1. There are 16,16,32,64,128 directed comparisons by level. All 136 previous canonical-direction comparisons are included and marked.",
+  "estimator": "Original evaluator directional MLP reconstruction, seed 42, all 100 source texts for feature vocabulary, standardisation, and reconstruction training with original early stopping; score the 100 target texts. Reuse source-only fit for targets. No use of classifier 80/20 split in reconstruction.",
+  "scores": "Median of pairwise target reconstruction MSE for each LCA level; take base-10 logarithm after that median. Preserve all MSEs, canonical subset, MAEs, spreads, and warning information.",
+  "checks": "Check cached feature matrices and full direct original evaluator metrics on predetermined source/target pairs (0,0), (0,4), and (15,0), covering levels 0,3,4. Check original full model state byte hash and all corpus hashes. Compare two independent fits for first source via original evaluator. No tuning, task substitution, or score-dependent exclusions.",
+  "scope": "Single previously illustrated stored generator. Both directions were specified before any reconstruction scores for these samples were available."
+}

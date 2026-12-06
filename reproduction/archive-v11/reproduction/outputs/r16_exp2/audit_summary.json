@@ -1,0 +1,8 @@
+{
+  "tree_task_count": 384,
+  "document_count": 65100,
+  "total_test_decisions": 15360,
+  "sum_train_test_collision_counts": 0,
+  "n_topology_seed_profiles": 12,
+  "tree_runs_with_warnings": []
+}

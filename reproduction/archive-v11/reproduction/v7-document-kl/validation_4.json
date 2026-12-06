@@ -1,0 +1,12 @@
+[
+  {
+    "native_loglik_residual": 1.1368683772161603e-13,
+    "mass_residual": 2.220446049250313e-16,
+    "brute_force_residual": 0.0
+  },
+  {
+    "native_loglik_residual": 1.3642420526593924e-12,
+    "mass_residual": 1.1102230246251565e-16,
+    "brute_force_residual": 3.552713678800501e-15
+  }
+]

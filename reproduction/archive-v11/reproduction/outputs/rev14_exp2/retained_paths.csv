@@ -1,0 +1,580 @@
+corpus,class_id,class_path,source
+wos,0,"[0, ""Algorithm design""]",outputs/real_comparison/data/selected_external_records.csv
+wos,1,"[0, ""Bioinformatics""]",outputs/real_comparison/data/selected_external_records.csv
+wos,2,"[0, ""Computer graphics""]",outputs/real_comparison/data/selected_external_records.csv
+wos,3,"[0, ""Computer programming""]",outputs/real_comparison/data/selected_external_records.csv
+wos,4,"[0, ""Computer vision""]",outputs/real_comparison/data/selected_external_records.csv
+wos,5,"[0, ""Cryptography""]",outputs/real_comparison/data/selected_external_records.csv
+wos,6,"[0, ""Data structures""]",outputs/real_comparison/data/selected_external_records.csv
+wos,7,"[0, ""Distributed computing""]",outputs/real_comparison/data/selected_external_records.csv
+wos,8,"[0, ""Image processing""]",outputs/real_comparison/data/selected_external_records.csv
+wos,9,"[0, ""Machine learning""]",outputs/real_comparison/data/selected_external_records.csv
+wos,10,"[0, ""Operating systems""]",outputs/real_comparison/data/selected_external_records.csv
+wos,11,"[0, ""Parallel computing""]",outputs/real_comparison/data/selected_external_records.csv
+wos,12,"[0, ""Relational databases""]",outputs/real_comparison/data/selected_external_records.csv
+wos,13,"[0, ""Software engineering""]",outputs/real_comparison/data/selected_external_records.csv
+wos,14,"[0, ""Symbolic computation""]",outputs/real_comparison/data/selected_external_records.csv
+wos,15,"[0, ""network security""]",outputs/real_comparison/data/selected_external_records.csv
+wos,16,"[1, ""Control engineering""]",outputs/real_comparison/data/selected_external_records.csv
+wos,17,"[1, ""Digital control""]",outputs/real_comparison/data/selected_external_records.csv
+wos,18,"[1, ""Electric motor""]",outputs/real_comparison/data/selected_external_records.csv
+wos,19,"[1, ""Electrical circuits""]",outputs/real_comparison/data/selected_external_records.csv
+wos,20,"[1, ""Electrical network""]",outputs/real_comparison/data/selected_external_records.csv
+wos,21,"[1, ""Electricity""]",outputs/real_comparison/data/selected_external_records.csv
+wos,22,"[1, ""Microcontroller""]",outputs/real_comparison/data/selected_external_records.csv
+wos,23,"[1, ""Operational amplifier""]",outputs/real_comparison/data/selected_external_records.csv
+wos,24,"[1, ""PID controller""]",outputs/real_comparison/data/selected_external_records.csv
+wos,25,"[1, ""Signal-flow graph""]",outputs/real_comparison/data/selected_external_records.csv
+wos,26,"[1, ""State space representation""]",outputs/real_comparison/data/selected_external_records.csv
+wos,27,"[1, ""System identification""]",outputs/real_comparison/data/selected_external_records.csv
+wos,28,"[2, ""Antisocial personality disorder""]",outputs/real_comparison/data/selected_external_records.csv
+wos,29,"[2, ""Attention""]",outputs/real_comparison/data/selected_external_records.csv
+wos,30,"[2, ""Borderline personality disorder""]",outputs/real_comparison/data/selected_external_records.csv
+wos,31,"[2, ""Child abuse""]",outputs/real_comparison/data/selected_external_records.csv
+wos,32,"[2, ""Depression""]",outputs/real_comparison/data/selected_external_records.csv
+wos,33,"[2, ""Eating disorders""]",outputs/real_comparison/data/selected_external_records.csv
+wos,34,"[2, ""False memories""]",outputs/real_comparison/data/selected_external_records.csv
+wos,35,"[2, ""Gender roles""]",outputs/real_comparison/data/selected_external_records.csv
+wos,36,"[2, ""Leadership""]",outputs/real_comparison/data/selected_external_records.csv
+wos,37,"[2, ""Media violence""]",outputs/real_comparison/data/selected_external_records.csv
+wos,38,"[2, ""Nonverbal communication""]",outputs/real_comparison/data/selected_external_records.csv
+wos,39,"[2, ""Person perception""]",outputs/real_comparison/data/selected_external_records.csv
+wos,40,"[2, ""Prejudice""]",outputs/real_comparison/data/selected_external_records.csv
+wos,41,"[2, ""Prenatal development""]",outputs/real_comparison/data/selected_external_records.csv
+wos,42,"[2, ""Problem-solving""]",outputs/real_comparison/data/selected_external_records.csv
+wos,43,"[2, ""Prosocial behavior""]",outputs/real_comparison/data/selected_external_records.csv
+wos,44,"[2, ""Schizophrenia""]",outputs/real_comparison/data/selected_external_records.csv
+wos,45,"[2, ""Seasonal affective disorder""]",outputs/real_comparison/data/selected_external_records.csv
+wos,46,"[2, ""Social cognition""]",outputs/real_comparison/data/selected_external_records.csv
+wos,47,"[3, ""Fluid mechanics""]",outputs/real_comparison/data/selected_external_records.csv
+wos,48,"[3, ""Hydraulics""]",outputs/real_comparison/data/selected_external_records.csv
+wos,49,"[3, ""Internal combustion engine""]",outputs/real_comparison/data/selected_external_records.csv
+wos,50,"[3, ""Machine design""]",outputs/real_comparison/data/selected_external_records.csv
+wos,51,"[3, ""Manufacturing engineering""]",outputs/real_comparison/data/selected_external_records.csv
+wos,52,"[3, ""Materials Engineering""]",outputs/real_comparison/data/selected_external_records.csv
+wos,53,"[3, ""Strength of materials""]",outputs/real_comparison/data/selected_external_records.csv
+wos,54,"[3, ""Thermodynamics""]",outputs/real_comparison/data/selected_external_records.csv
+wos,55,"[3, ""computer-aided design""]",outputs/real_comparison/data/selected_external_records.csv
+wos,56,"[4, ""Ambient Intelligence""]",outputs/real_comparison/data/selected_external_records.csv
+wos,57,"[4, ""Construction Management""]",outputs/real_comparison/data/selected_external_records.csv
+wos,58,"[4, ""Geotextile""]",outputs/real_comparison/data/selected_external_records.csv
+wos,59,"[4, ""Green Building""]",outputs/real_comparison/data/selected_external_records.csv
+wos,60,"[4, ""Rainwater Harvesting""]",outputs/real_comparison/data/selected_external_records.csv
+wos,61,"[4, ""Remote Sensing""]",outputs/real_comparison/data/selected_external_records.csv
+wos,62,"[4, ""Smart Material""]",outputs/real_comparison/data/selected_external_records.csv
+wos,63,"[4, ""Solar Energy""]",outputs/real_comparison/data/selected_external_records.csv
+wos,64,"[4, ""Suspension Bridge""]",outputs/real_comparison/data/selected_external_records.csv
+wos,65,"[4, ""Water Pollution""]",outputs/real_comparison/data/selected_external_records.csv
+wos,66,"[5, ""Addiction""]",outputs/real_comparison/data/selected_external_records.csv
+wos,67,"[5, ""Allergies""]",outputs/real_comparison/data/selected_external_records.csv
+wos,68,"[5, ""Alzheimer's Disease""]",outputs/real_comparison/data/selected_external_records.csv
+wos,69,"[5, ""Ankylosing Spondylitis""]",outputs/real_comparison/data/selected_external_records.csv
+wos,70,"[5, ""Asthma""]",outputs/real_comparison/data/selected_external_records.csv
+wos,71,"[5, ""Atopic Dermatitis""]",outputs/real_comparison/data/selected_external_records.csv
+wos,72,"[5, ""Atrial Fibrillation""]",outputs/real_comparison/data/selected_external_records.csv
+wos,73,"[5, ""Autism""]",outputs/real_comparison/data/selected_external_records.csv
+wos,74,"[5, ""Bipolar Disorder""]",outputs/real_comparison/data/selected_external_records.csv
+wos,75,"[5, ""Birth Control""]",outputs/real_comparison/data/selected_external_records.csv
+wos,76,"[5, ""Cancer""]",outputs/real_comparison/data/selected_external_records.csv
+wos,77,"[5, ""Children's Health""]",outputs/real_comparison/data/selected_external_records.csv
+wos,78,"[5, ""Dementia""]",outputs/real_comparison/data/selected_external_records.csv
+wos,79,"[5, ""Diabetes""]",outputs/real_comparison/data/selected_external_records.csv
+wos,80,"[5, ""Emergency Contraception""]",outputs/real_comparison/data/selected_external_records.csv
+wos,81,"[5, ""Fungal Infection""]",outputs/real_comparison/data/selected_external_records.csv
+wos,82,"[5, ""HIV/AIDS""]",outputs/real_comparison/data/selected_external_records.csv
+wos,83,"[5, ""Headache""]",outputs/real_comparison/data/selected_external_records.csv
+wos,84,"[5, ""Hepatitis C""]",outputs/real_comparison/data/selected_external_records.csv
+wos,85,"[5, ""Hypothyroidism""]",outputs/real_comparison/data/selected_external_records.csv
+wos,86,"[5, ""Irritable Bowel Syndrome""]",outputs/real_comparison/data/selected_external_records.csv
+wos,87,"[5, ""Low Testosterone""]",outputs/real_comparison/data/selected_external_records.csv
+wos,88,"[5, ""Lymphoma""]",outputs/real_comparison/data/selected_external_records.csv
+wos,89,"[5, ""Medicare""]",outputs/real_comparison/data/selected_external_records.csv
+wos,90,"[5, ""Menopause""]",outputs/real_comparison/data/selected_external_records.csv
+wos,91,"[5, ""Multiple Sclerosis""]",outputs/real_comparison/data/selected_external_records.csv
+wos,92,"[5, ""Osteoarthritis""]",outputs/real_comparison/data/selected_external_records.csv
+wos,93,"[5, ""Osteoporosis""]",outputs/real_comparison/data/selected_external_records.csv
+wos,94,"[5, ""Overactive Bladder""]",outputs/real_comparison/data/selected_external_records.csv
+wos,95,"[5, ""Parenting""]",outputs/real_comparison/data/selected_external_records.csv
+wos,96,"[5, ""Parkinson's Disease""]",outputs/real_comparison/data/selected_external_records.csv
+wos,97,"[5, ""Skin Care""]",outputs/real_comparison/data/selected_external_records.csv
+wos,98,"[5, ""Sports Injuries""]",outputs/real_comparison/data/selected_external_records.csv
+wos,99,"[5, ""Stress Management""]",outputs/real_comparison/data/selected_external_records.csv
+wos,100,"[5, ""Weight Loss""]",outputs/real_comparison/data/selected_external_records.csv
+wos,101,"[6, ""Cell biology""]",outputs/real_comparison/data/selected_external_records.csv
+wos,102,"[6, ""Enzymology""]",outputs/real_comparison/data/selected_external_records.csv
+wos,103,"[6, ""Genetics""]",outputs/real_comparison/data/selected_external_records.csv
+wos,104,"[6, ""Human Metabolism""]",outputs/real_comparison/data/selected_external_records.csv
+wos,105,"[6, ""Immunology""]",outputs/real_comparison/data/selected_external_records.csv
+wos,106,"[6, ""Molecular biology""]",outputs/real_comparison/data/selected_external_records.csv
+wos,107,"[6, ""Northern blotting""]",outputs/real_comparison/data/selected_external_records.csv
+wos,108,"[6, ""Polymerase chain reaction""]",outputs/real_comparison/data/selected_external_records.csv
+wos,109,"[6, ""Southern blotting""]",outputs/real_comparison/data/selected_external_records.csv
+amazon,0,"[""baby products"", ""car seats accessories"", ""accessories""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,1,"[""baby products"", ""car seats accessories"", ""car seats""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,2,"[""baby products"", ""diapering"", ""disposable diapers""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,3,"[""baby products"", ""feeding"", ""bottle feeding""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,4,"[""baby products"", ""feeding"", ""breastfeeding""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,5,"[""baby products"", ""feeding"", ""highchairs booster seats""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,6,"[""baby products"", ""feeding"", ""solid feeding""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,7,"[""baby products"", ""nursery"", ""bedding""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,8,"[""baby products"", ""nursery"", ""furniture""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,9,"[""baby products"", ""nursery"", ""nursery d cor""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,10,"[""baby products"", ""safety"", ""gates doorways""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,11,"[""beauty"", ""bath body"", ""cleansers""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,12,"[""beauty"", ""fragrance"", ""men s""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,13,"[""beauty"", ""fragrance"", ""women s""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,14,"[""beauty"", ""hair care"", ""conditioners""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,15,"[""beauty"", ""hair care"", ""hair color""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,16,"[""beauty"", ""hair care"", ""hair scalp treatments""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,17,"[""beauty"", ""hair care"", ""shampoos""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,18,"[""beauty"", ""hair care"", ""styling products""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,19,"[""beauty"", ""hair care"", ""styling tools""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,20,"[""beauty"", ""makeup"", ""eyes""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,21,"[""beauty"", ""makeup"", ""face""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,22,"[""beauty"", ""makeup"", ""lips""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,23,"[""beauty"", ""makeup"", ""nails""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,24,"[""beauty"", ""skin care"", ""body""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,25,"[""beauty"", ""skin care"", ""face""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,26,"[""beauty"", ""skin care"", ""hands nails""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,27,"[""beauty"", ""skin care"", ""sun""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,28,"[""grocery gourmet food"", ""beverages"", ""coffee""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,29,"[""grocery gourmet food"", ""beverages"", ""tea""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,30,"[""grocery gourmet food"", ""breakfast foods"", ""breakfast cereal bars""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,31,"[""grocery gourmet food"", ""breakfast foods"", ""cereals""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,32,"[""grocery gourmet food"", ""pantry staples"", ""canned jarred food""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,33,"[""grocery gourmet food"", ""pantry staples"", ""cooking baking supplies""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,34,"[""grocery gourmet food"", ""pantry staples"", ""herbs""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,35,"[""grocery gourmet food"", ""pantry staples"", ""sauces""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,36,"[""grocery gourmet food"", ""snack food"", ""crackers""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,37,"[""health personal care"", ""health care"", ""alternative medicine""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,38,"[""health personal care"", ""health care"", ""digestion nausea""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,39,"[""health personal care"", ""health care"", ""first aid""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,40,"[""health personal care"", ""health care"", ""foot care""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,41,"[""health personal care"", ""health care"", ""incontinence""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,42,"[""health personal care"", ""health care"", ""massage relaxation""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,43,"[""health personal care"", ""health care"", ""pain relievers""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,44,"[""health personal care"", ""household supplies"", ""cleaning tools""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,45,"[""health personal care"", ""household supplies"", ""household batteries""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,46,"[""health personal care"", ""household supplies"", ""household cleaning""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,47,"[""health personal care"", ""household supplies"", ""laundry""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,48,"[""health personal care"", ""household supplies"", ""paper plastic""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,49,"[""health personal care"", ""medical supplies equipment"", ""braces""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,50,"[""health personal care"", ""medical supplies equipment"", ""daily living aids""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,51,"[""health personal care"", ""medical supplies equipment"", ""health monitors""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,52,"[""health personal care"", ""medical supplies equipment"", ""mobility aids equipment""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,53,"[""health personal care"", ""nutrition wellness"", ""nutrition bars drinks""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,54,"[""health personal care"", ""nutrition wellness"", ""sports supplements""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,55,"[""health personal care"", ""nutrition wellness"", ""vitamins supplements""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,56,"[""health personal care"", ""nutrition wellness"", ""weight loss products""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,57,"[""health personal care"", ""personal care"", ""deodorants antiperspirants""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,58,"[""health personal care"", ""personal care"", ""eye care""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,59,"[""health personal care"", ""personal care"", ""lip care products""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,60,"[""health personal care"", ""personal care"", ""oral hygiene""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,61,"[""health personal care"", ""personal care"", ""shaving hair removal""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,62,"[""health personal care"", ""sexual wellness"", ""adult toys games""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,63,"[""health personal care"", ""sexual wellness"", ""safer sex""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,64,"[""pet supplies"", ""cats"", ""beds furniture""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,65,"[""pet supplies"", ""cats"", ""feeding watering supplies""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,66,"[""pet supplies"", ""cats"", ""grooming""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,67,"[""pet supplies"", ""cats"", ""health supplies""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,68,"[""pet supplies"", ""cats"", ""litter housebreaking""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,69,"[""pet supplies"", ""cats"", ""toys""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,70,"[""pet supplies"", ""dogs"", ""apparel accessories""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,71,"[""pet supplies"", ""dogs"", ""beds furniture""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,72,"[""pet supplies"", ""dogs"", ""collars""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,73,"[""pet supplies"", ""dogs"", ""feeding watering supplies""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,74,"[""pet supplies"", ""dogs"", ""grooming""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,75,"[""pet supplies"", ""dogs"", ""health supplies""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,76,"[""pet supplies"", ""dogs"", ""toys""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,77,"[""pet supplies"", ""dogs"", ""training behavior aids""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,78,"[""pet supplies"", ""dogs"", ""treats""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,79,"[""pet supplies"", ""fish aquatic pets"", ""pumps filters""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,80,"[""toys games"", ""action toy figures"", ""figures""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,81,"[""toys games"", ""action toy figures"", ""playsets""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,82,"[""toys games"", ""arts crafts"", ""craft kits""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,83,"[""toys games"", ""arts crafts"", ""drawing painting supplies""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,84,"[""toys games"", ""baby toddler toys"", ""bath toys""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,85,"[""toys games"", ""baby toddler toys"", ""music sound""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,86,"[""toys games"", ""building toys"", ""building sets""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,87,"[""toys games"", ""dolls accessories"", ""doll accessories""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,88,"[""toys games"", ""dolls accessories"", ""dolls""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,89,"[""toys games"", ""dolls accessories"", ""playsets""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,90,"[""toys games"", ""dress up pretend play"", ""pretend play""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,91,"[""toys games"", ""electronics for kids"", ""electronic toys""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,92,"[""toys games"", ""electronics for kids"", ""systems accessories""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,93,"[""toys games"", ""games"", ""board games""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,94,"[""toys games"", ""games"", ""card games""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,95,"[""toys games"", ""hobbies"", ""model building kits tools""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,96,"[""toys games"", ""learning education"", ""science""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,97,"[""toys games"", ""puzzles"", ""jigsaw puzzles""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,98,"[""toys games"", ""sports outdoor play"", ""gym sets swings""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,99,"[""toys games"", ""sports outdoor play"", ""pools water fun""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,100,"[""toys games"", ""stuffed animals plush"", ""animals figures""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,101,"[""toys games"", ""tricycles"", ""scooters wagons""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,102,"[""toys games"", ""vehicles remote control"", ""play trains railway sets""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,103,"[""toys games"", ""vehicles remote control"", ""play vehicles""]",outputs/real_extensions/amazon/selected_records.csv
+amazon,104,"[""toys games"", ""vehicles remote control"", ""vehicle playsets""]",outputs/real_extensions/amazon/selected_records.csv
+dbpedia,0,"[""Agent"", ""Actor"", ""AdultActor""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,1,"[""Agent"", ""Actor"", ""VoiceActor""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,2,"[""Agent"", ""Artist"", ""Comedian""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,3,"[""Agent"", ""Artist"", ""ComicsCreator""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,4,"[""Agent"", ""Artist"", ""FashionDesigner""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,5,"[""Agent"", ""Artist"", ""Painter""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,6,"[""Agent"", ""Artist"", ""Photographer""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,7,"[""Agent"", ""Athlete"", ""AustralianRulesFootballPlayer""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,8,"[""Agent"", ""Athlete"", ""BadmintonPlayer""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,9,"[""Agent"", ""Athlete"", ""BaseballPlayer""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,10,"[""Agent"", ""Athlete"", ""BasketballPlayer""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,11,"[""Agent"", ""Athlete"", ""Bodybuilder""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,12,"[""Agent"", ""Athlete"", ""Canoeist""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,13,"[""Agent"", ""Athlete"", ""ChessPlayer""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,14,"[""Agent"", ""Athlete"", ""Cricketer""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,15,"[""Agent"", ""Athlete"", ""Cyclist""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,16,"[""Agent"", ""Athlete"", ""DartsPlayer""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,17,"[""Agent"", ""Athlete"", ""GaelicGamesPlayer""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,18,"[""Agent"", ""Athlete"", ""GolfPlayer""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,19,"[""Agent"", ""Athlete"", ""Gymnast""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,20,"[""Agent"", ""Athlete"", ""HandballPlayer""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,21,"[""Agent"", ""Athlete"", ""HorseRider""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,22,"[""Agent"", ""Athlete"", ""Jockey""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,23,"[""Agent"", ""Athlete"", ""LacrossePlayer""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,24,"[""Agent"", ""Athlete"", ""MartialArtist""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,25,"[""Agent"", ""Athlete"", ""PokerPlayer""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,26,"[""Agent"", ""Athlete"", ""Rower""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,27,"[""Agent"", ""Athlete"", ""RugbyPlayer""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,28,"[""Agent"", ""Athlete"", ""SoccerPlayer""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,29,"[""Agent"", ""Athlete"", ""SquashPlayer""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,30,"[""Agent"", ""Athlete"", ""Swimmer""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,31,"[""Agent"", ""Athlete"", ""TableTennisPlayer""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,32,"[""Agent"", ""Athlete"", ""TennisPlayer""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,33,"[""Agent"", ""Boxer"", ""AmateurBoxer""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,34,"[""Agent"", ""BritishRoyalty"", ""Baronet""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,35,"[""Agent"", ""Broadcaster"", ""BroadcastNetwork""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,36,"[""Agent"", ""Broadcaster"", ""RadioStation""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,37,"[""Agent"", ""Broadcaster"", ""TelevisionStation""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,38,"[""Agent"", ""Cleric"", ""Cardinal""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,39,"[""Agent"", ""Cleric"", ""ChristianBishop""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,40,"[""Agent"", ""Cleric"", ""Pope""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,41,"[""Agent"", ""Cleric"", ""Saint""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,42,"[""Agent"", ""Coach"", ""CollegeCoach""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,43,"[""Agent"", ""ComicsCharacter"", ""AnimangaCharacter""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,44,"[""Agent"", ""Company"", ""Airline""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,45,"[""Agent"", ""Company"", ""Bank""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,46,"[""Agent"", ""Company"", ""Brewery""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,47,"[""Agent"", ""Company"", ""BusCompany""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,48,"[""Agent"", ""Company"", ""LawFirm""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,49,"[""Agent"", ""Company"", ""Publisher""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,50,"[""Agent"", ""Company"", ""RecordLabel""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,51,"[""Agent"", ""Company"", ""Winery""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,52,"[""Agent"", ""EducationalInstitution"", ""Library""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,53,"[""Agent"", ""EducationalInstitution"", ""School""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,54,"[""Agent"", ""EducationalInstitution"", ""University""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,55,"[""Agent"", ""FictionalCharacter"", ""MythologicalFigure""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,56,"[""Agent"", ""FictionalCharacter"", ""SoapCharacter""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,57,"[""Agent"", ""GridironFootballPlayer"", ""AmericanFootballPlayer""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,58,"[""Agent"", ""Group"", ""Band""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,59,"[""Agent"", ""MotorcycleRider"", ""SpeedwayRider""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,60,"[""Agent"", ""MusicalArtist"", ""ClassicalMusicArtist""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,61,"[""Agent"", ""Organisation"", ""Legislature""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,62,"[""Agent"", ""Organisation"", ""MilitaryUnit""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,63,"[""Agent"", ""Organisation"", ""PoliticalParty""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,64,"[""Agent"", ""Organisation"", ""PublicTransitSystem""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,65,"[""Agent"", ""Organisation"", ""TradeUnion""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,66,"[""Agent"", ""OrganisationMember"", ""SportsTeamMember""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,67,"[""Agent"", ""Person"", ""Ambassador""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,68,"[""Agent"", ""Person"", ""Architect""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,69,"[""Agent"", ""Person"", ""Astronaut""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,70,"[""Agent"", ""Person"", ""BeautyQueen""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,71,"[""Agent"", ""Person"", ""BusinessPerson""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,72,"[""Agent"", ""Person"", ""Chef""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,73,"[""Agent"", ""Person"", ""Economist""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,74,"[""Agent"", ""Person"", ""Engineer""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,75,"[""Agent"", ""Person"", ""Journalist""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,76,"[""Agent"", ""Person"", ""Judge""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,77,"[""Agent"", ""Person"", ""MilitaryPerson""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,78,"[""Agent"", ""Person"", ""Model""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,79,"[""Agent"", ""Person"", ""Monarch""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,80,"[""Agent"", ""Person"", ""Noble""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,81,"[""Agent"", ""Person"", ""OfficeHolder""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,82,"[""Agent"", ""Person"", ""Philosopher""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,83,"[""Agent"", ""Person"", ""PlayboyPlaymate""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,84,"[""Agent"", ""Person"", ""Religious""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,85,"[""Agent"", ""Politician"", ""Congressman""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,86,"[""Agent"", ""Politician"", ""Governor""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,87,"[""Agent"", ""Politician"", ""Mayor""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,88,"[""Agent"", ""Politician"", ""MemberOfParliament""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,89,"[""Agent"", ""Politician"", ""President""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,90,"[""Agent"", ""Politician"", ""PrimeMinister""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,91,"[""Agent"", ""Politician"", ""Senator""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,92,"[""Agent"", ""Presenter"", ""RadioHost""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,93,"[""Agent"", ""RacingDriver"", ""FormulaOneRacer""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,94,"[""Agent"", ""RacingDriver"", ""NascarDriver""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,95,"[""Agent"", ""Scientist"", ""Entomologist""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,96,"[""Agent"", ""Scientist"", ""Medician""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,97,"[""Agent"", ""SportsLeague"", ""BaseballLeague""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,98,"[""Agent"", ""SportsLeague"", ""BasketballLeague""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,99,"[""Agent"", ""SportsLeague"", ""IceHockeyLeague""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,100,"[""Agent"", ""SportsLeague"", ""RugbyLeague""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,101,"[""Agent"", ""SportsLeague"", ""SoccerLeague""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,102,"[""Agent"", ""SportsManager"", ""SoccerManager""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,103,"[""Agent"", ""SportsTeam"", ""AustralianFootballTeam""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,104,"[""Agent"", ""SportsTeam"", ""BasketballTeam""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,105,"[""Agent"", ""SportsTeam"", ""CricketTeam""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,106,"[""Agent"", ""SportsTeam"", ""CyclingTeam""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,107,"[""Agent"", ""SportsTeam"", ""HandballTeam""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,108,"[""Agent"", ""SportsTeam"", ""HockeyTeam""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,109,"[""Agent"", ""SportsTeam"", ""RugbyClub""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,110,"[""Agent"", ""WinterSportPlayer"", ""Curler""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,111,"[""Agent"", ""WinterSportPlayer"", ""FigureSkater""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,112,"[""Agent"", ""WinterSportPlayer"", ""IceHockeyPlayer""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,113,"[""Agent"", ""WinterSportPlayer"", ""Skater""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,114,"[""Agent"", ""WinterSportPlayer"", ""Skier""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,115,"[""Agent"", ""Wrestler"", ""SumoWrestler""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,116,"[""Agent"", ""Writer"", ""Historian""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,117,"[""Agent"", ""Writer"", ""Poet""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,118,"[""Agent"", ""Writer"", ""ScreenWriter""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,119,"[""Device"", ""Engine"", ""AutomobileEngine""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,120,"[""Event"", ""NaturalEvent"", ""Earthquake""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,121,"[""Event"", ""NaturalEvent"", ""SolarEclipse""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,122,"[""Event"", ""Olympics"", ""OlympicEvent""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,123,"[""Event"", ""Race"", ""CyclingRace""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,124,"[""Event"", ""Race"", ""HorseRace""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,125,"[""Event"", ""SocietalEvent"", ""Convention""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,126,"[""Event"", ""SocietalEvent"", ""Election""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,127,"[""Event"", ""SocietalEvent"", ""FilmFestival""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,128,"[""Event"", ""SocietalEvent"", ""MilitaryConflict""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,129,"[""Event"", ""SocietalEvent"", ""MusicFestival""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,130,"[""Event"", ""SportsEvent"", ""FootballMatch""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,131,"[""Event"", ""SportsEvent"", ""GrandPrix""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,132,"[""Event"", ""SportsEvent"", ""MixedMartialArtsEvent""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,133,"[""Event"", ""SportsEvent"", ""WrestlingEvent""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,134,"[""Event"", ""Tournament"", ""GolfTournament""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,135,"[""Event"", ""Tournament"", ""SoccerTournament""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,136,"[""Event"", ""Tournament"", ""TennisTournament""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,137,"[""Event"", ""Tournament"", ""WomensTennisAssociationTournament""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,138,"[""Place"", ""AmusementParkAttraction"", ""RollerCoaster""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,139,"[""Place"", ""BodyOfWater"", ""Lake""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,140,"[""Place"", ""Building"", ""Castle""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,141,"[""Place"", ""Building"", ""HistoricBuilding""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,142,"[""Place"", ""Building"", ""Hospital""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,143,"[""Place"", ""Building"", ""Hotel""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,144,"[""Place"", ""Building"", ""Museum""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,145,"[""Place"", ""Building"", ""Prison""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,146,"[""Place"", ""Building"", ""Restaurant""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,147,"[""Place"", ""Building"", ""ShoppingMall""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,148,"[""Place"", ""CelestialBody"", ""Galaxy""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,149,"[""Place"", ""CelestialBody"", ""Planet""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,150,"[""Place"", ""ClericalAdministrativeRegion"", ""Diocese""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,151,"[""Place"", ""Infrastructure"", ""Airport""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,152,"[""Place"", ""Infrastructure"", ""Dam""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,153,"[""Place"", ""NaturalPlace"", ""Cave""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,154,"[""Place"", ""NaturalPlace"", ""Glacier""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,155,"[""Place"", ""NaturalPlace"", ""Mountain""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,156,"[""Place"", ""NaturalPlace"", ""MountainPass""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,157,"[""Place"", ""NaturalPlace"", ""MountainRange""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,158,"[""Place"", ""NaturalPlace"", ""Volcano""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,159,"[""Place"", ""RaceTrack"", ""Racecourse""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,160,"[""Place"", ""RouteOfTransportation"", ""Bridge""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,161,"[""Place"", ""RouteOfTransportation"", ""RailwayLine""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,162,"[""Place"", ""RouteOfTransportation"", ""Road""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,163,"[""Place"", ""RouteOfTransportation"", ""RoadTunnel""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,164,"[""Place"", ""Satellite"", ""ArtificialSatellite""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,165,"[""Place"", ""Settlement"", ""Town""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,166,"[""Place"", ""Settlement"", ""Village""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,167,"[""Place"", ""SportFacility"", ""CricketGround""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,168,"[""Place"", ""SportFacility"", ""GolfCourse""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,169,"[""Place"", ""SportFacility"", ""Stadium""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,170,"[""Place"", ""Station"", ""RailwayStation""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,171,"[""Place"", ""Stream"", ""Canal""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,172,"[""Place"", ""Stream"", ""River""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,173,"[""Place"", ""Tower"", ""Lighthouse""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,174,"[""Place"", ""Venue"", ""Theatre""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,175,"[""Species"", ""Animal"", ""Amphibian""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,176,"[""Species"", ""Animal"", ""Arachnid""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,177,"[""Species"", ""Animal"", ""Bird""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,178,"[""Species"", ""Animal"", ""Crustacean""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,179,"[""Species"", ""Animal"", ""Fish""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,180,"[""Species"", ""Animal"", ""Insect""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,181,"[""Species"", ""Animal"", ""Mollusca""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,182,"[""Species"", ""Animal"", ""Reptile""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,183,"[""Species"", ""Eukaryote"", ""Fungus""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,184,"[""Species"", ""FloweringPlant"", ""Grape""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,185,"[""Species"", ""Horse"", ""RaceHorse""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,186,"[""Species"", ""Plant"", ""Conifer""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,187,"[""Species"", ""Plant"", ""CultivatedVariety""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,188,"[""Species"", ""Plant"", ""Fern""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,189,"[""Species"", ""Plant"", ""GreenAlga""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,190,"[""Species"", ""Plant"", ""Moss""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,191,"[""SportsSeason"", ""FootballLeagueSeason"", ""NationalFootballLeagueSeason""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,192,"[""SportsSeason"", ""SportsTeamSeason"", ""BaseballSeason""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,193,"[""SportsSeason"", ""SportsTeamSeason"", ""NCAATeamSeason""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,194,"[""SportsSeason"", ""SportsTeamSeason"", ""SoccerClubSeason""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,195,"[""TopicalConcept"", ""Genre"", ""MusicGenre""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,196,"[""UnitOfWork"", ""LegalCase"", ""SupremeCourtOfTheUnitedStatesCase""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,197,"[""Work"", ""Cartoon"", ""Anime""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,198,"[""Work"", ""Cartoon"", ""HollywoodCartoon""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,199,"[""Work"", ""Comic"", ""ComicStrip""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,200,"[""Work"", ""Comic"", ""Manga""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,201,"[""Work"", ""MusicalWork"", ""Album""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,202,"[""Work"", ""MusicalWork"", ""ArtistDiscography""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,203,"[""Work"", ""MusicalWork"", ""ClassicalMusicComposition""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,204,"[""Work"", ""MusicalWork"", ""Musical""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,205,"[""Work"", ""MusicalWork"", ""Single""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,206,"[""Work"", ""PeriodicalLiterature"", ""AcademicJournal""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,207,"[""Work"", ""PeriodicalLiterature"", ""Magazine""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,208,"[""Work"", ""PeriodicalLiterature"", ""Newspaper""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,209,"[""Work"", ""Software"", ""VideoGame""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,210,"[""Work"", ""Song"", ""EurovisionSongContestEntry""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,211,"[""Work"", ""WrittenWork"", ""Play""]",outputs/real_extensions/dbpedia/selected_records.csv
+dbpedia,212,"[""Work"", ""WrittenWork"", ""Poem""]",outputs/real_extensions/dbpedia/selected_records.csv
+scihtc,0,"[""Applied computing"", ""Computers in other domains"", ""Personal computers and PC applications"", ""Computer games""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,1,"[""Applied computing"", ""Computers in other domains"", ""Personal computers and PC applications"", ""Microcomputers""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,2,"[""Applied computing"", ""Document management and text processing"", ""Document capture"", ""Document analysis""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,3,"[""Applied computing"", ""Document management and text processing"", ""Document capture"", ""Graphics recognition and interpretation""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,4,"[""Applied computing"", ""Document management and text processing"", ""Document preparation"", ""Markup languages""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,5,"[""Applied computing"", ""Document management and text processing"", ""Document preparation"", ""Multi / mixed media creation""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,6,"[""Applied computing"", ""Operations research"", ""Industry and manufacturing"", ""Command and control""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,7,"[""Applied computing"", ""Physical sciences and engineering"", ""Engineering"", ""Computer-aided design""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,8,"[""Computer systems organization"", ""Architectures"", ""Other architectures"", ""Heterogeneous (hybrid) systems""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,9,"[""Computer systems organization"", ""Architectures"", ""Other architectures"", ""Reconfigurable computing""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,10,"[""Computer systems organization"", ""Architectures"", ""Other architectures"", ""Special purpose systems""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,11,"[""Computer systems organization"", ""Architectures"", ""Parallel architectures"", ""Interconnection architectures""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,12,"[""Computer systems organization"", ""Architectures"", ""Parallel architectures"", ""Multiple instruction, multiple data""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,13,"[""Computer systems organization"", ""Embedded and cyber-physical systems"", ""Robotics"", ""External interfaces for robotics""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,14,"[""Computer systems organization"", ""Embedded and cyber-physical systems"", ""Robotics"", ""Robotic autonomy""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,15,"[""Computing methodologies"", ""Artificial intelligence"", ""Computer vision"", ""Computer vision problems""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,16,"[""Computing methodologies"", ""Artificial intelligence"", ""Computer vision"", ""Computer vision representations""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,17,"[""Computing methodologies"", ""Artificial intelligence"", ""Computer vision"", ""Computer vision tasks""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,18,"[""Computing methodologies"", ""Artificial intelligence"", ""Computer vision"", ""Image and video acquisition""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,19,"[""Computing methodologies"", ""Artificial intelligence"", ""Control methods"", ""Robotic planning""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,20,"[""Computing methodologies"", ""Artificial intelligence"", ""Distributed artificial intelligence"", ""Cooperation and coordination""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,21,"[""Computing methodologies"", ""Artificial intelligence"", ""Distributed artificial intelligence"", ""Intelligent agents""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,22,"[""Computing methodologies"", ""Artificial intelligence"", ""Distributed artificial intelligence"", ""Multi-agent systems""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,23,"[""Computing methodologies"", ""Artificial intelligence"", ""Knowledge representation and reasoning"", ""Semantic networks""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,24,"[""Computing methodologies"", ""Artificial intelligence"", ""Natural language processing"", ""Language resources""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,25,"[""Computing methodologies"", ""Artificial intelligence"", ""Philosophical/theoretical foundations of artificial intelligence"", ""Cognitive science""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,26,"[""Computing methodologies"", ""Artificial intelligence"", ""Planning and scheduling"", ""Robotic planning""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,27,"[""Computing methodologies"", ""Artificial intelligence"", ""Search methodologies"", ""Heuristic function construction""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,28,"[""Computing methodologies"", ""Computer graphics"", ""Graphics systems and interfaces"", ""Graphics processors""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,29,"[""Computing methodologies"", ""Computer graphics"", ""Graphics systems and interfaces"", ""Virtual reality""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,30,"[""Computing methodologies"", ""Computer graphics"", ""Image manipulation"", ""Image processing""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,31,"[""Computing methodologies"", ""Computer graphics"", ""Image manipulation"", ""Texturing""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,32,"[""Computing methodologies"", ""Computer graphics"", ""Rendering"", ""Ray tracing""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,33,"[""Computing methodologies"", ""Computer graphics"", ""Shape modeling"", ""Parametric curve and surface models""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,34,"[""Computing methodologies"", ""Computer graphics"", ""Shape modeling"", ""Volumetric models""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,35,"[""Computing methodologies"", ""Machine learning"", ""Learning paradigms"", ""Supervised learning""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,36,"[""Computing methodologies"", ""Machine learning"", ""Learning paradigms"", ""Unsupervised learning""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,37,"[""Computing methodologies"", ""Machine learning"", ""Machine learning algorithms"", ""Feature selection""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,38,"[""Computing methodologies"", ""Machine learning"", ""Machine learning approaches"", ""Classification and regression trees""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,39,"[""Computing methodologies"", ""Machine learning"", ""Machine learning approaches"", ""Logical and relational learning""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,40,"[""Computing methodologies"", ""Machine learning"", ""Machine learning approaches"", ""Markov decision processes""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,41,"[""Computing methodologies"", ""Machine learning"", ""Machine learning approaches"", ""Neural networks""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,42,"[""Computing methodologies"", ""Modeling and simulation"", ""Model development and analysis"", ""Model verification and validation""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,43,"[""Computing methodologies"", ""Modeling and simulation"", ""Model development and analysis"", ""Modeling methodologies""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,44,"[""Computing methodologies"", ""Modeling and simulation"", ""Simulation support systems"", ""Simulation environments""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,45,"[""Computing methodologies"", ""Modeling and simulation"", ""Simulation theory"", ""Systems theory""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,46,"[""Computing methodologies"", ""Symbolic and algebraic manipulation"", ""Symbolic and algebraic algorithms"", ""Algebraic algorithms""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,47,"[""Hardware"", ""Electronic design automation"", ""Logic synthesis"", ""Circuit optimization""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,48,"[""Hardware"", ""Electronic design automation"", ""Physical design (EDA)"", ""Partitioning and floorplanning""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,49,"[""Hardware"", ""Electronic design automation"", ""Physical design (EDA)"", ""Placement""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,50,"[""Hardware"", ""Hardware validation"", ""Functional verification"", ""Simulation and emulation""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,51,"[""Hardware"", ""Integrated circuits"", ""Logic circuits"", ""Arithmetic and datapath circuits""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,52,"[""Hardware"", ""Integrated circuits"", ""Logic circuits"", ""Combinational circuits""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,53,"[""Hardware"", ""Integrated circuits"", ""Semiconductor memory"", ""Dynamic memory""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,54,"[""Hardware"", ""Very large scale integration design"", ""Application-specific VLSI designs"", ""Application specific processors""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,55,"[""Human-centered computing"", ""Collaborative and social computing"", ""Collaborative and social computing systems and tools"", ""Asynchronous editors""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,56,"[""Human-centered computing"", ""Collaborative and social computing"", ""Collaborative and social computing theory, concepts and paradigms"", ""Computer supported cooperative work""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,57,"[""Human-centered computing"", ""Human computer interaction (HCI)"", ""Interaction devices"", ""Graphics input devices""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,58,"[""Human-centered computing"", ""Human computer interaction (HCI)"", ""Interaction devices"", ""Haptic devices""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,59,"[""Human-centered computing"", ""Human computer interaction (HCI)"", ""Interaction devices"", ""Touch screens""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,60,"[""Human-centered computing"", ""Human computer interaction (HCI)"", ""Interaction paradigms"", ""Graphical user interfaces""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,61,"[""Human-centered computing"", ""Human computer interaction (HCI)"", ""Interaction paradigms"", ""Hypertext / hypermedia""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,62,"[""Human-centered computing"", ""Human computer interaction (HCI)"", ""Interaction paradigms"", ""Natural language interfaces""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,63,"[""Human-centered computing"", ""Human computer interaction (HCI)"", ""Interaction paradigms"", ""Virtual reality""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,64,"[""Human-centered computing"", ""Human computer interaction (HCI)"", ""Interaction paradigms"", ""Web-based interaction""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,65,"[""Human-centered computing"", ""Human computer interaction (HCI)"", ""Interaction techniques"", ""Auditory feedback""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,66,"[""Human-centered computing"", ""Human computer interaction (HCI)"", ""Interactive systems and tools"", ""User interface management systems""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,67,"[""Human-centered computing"", ""Interaction design"", ""Interaction design process and methods"", ""Interface design prototyping""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,68,"[""Human-centered computing"", ""Interaction design"", ""Interaction design process and methods"", ""User centered design""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,69,"[""Human-centered computing"", ""Visualization"", ""Visualization application domains"", ""Geographic visualization""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,70,"[""Information systems"", ""Data management systems"", ""Data structures"", ""Data access methods""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,71,"[""Information systems"", ""Data management systems"", ""Data structures"", ""Data layout""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,72,"[""Information systems"", ""Data management systems"", ""Database design and models"", ""Relational database model""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,73,"[""Information systems"", ""Data management systems"", ""Database management system engines"", ""Database query processing""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,74,"[""Information systems"", ""Data management systems"", ""Database management system engines"", ""Parallel and distributed DBMSs""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,75,"[""Information systems"", ""Information retrieval"", ""Evaluation of retrieval results"", ""Relevance assessment""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,76,"[""Information systems"", ""Information retrieval"", ""Retrieval tasks and goals"", ""Clustering and classification""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,77,"[""Information systems"", ""Information retrieval"", ""Retrieval tasks and goals"", ""Document filtering""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,78,"[""Information systems"", ""Information retrieval"", ""Retrieval tasks and goals"", ""Information extraction""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,79,"[""Information systems"", ""Information retrieval"", ""Search engine architectures and scalability"", ""Distributed retrieval""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,80,"[""Information systems"", ""Information retrieval"", ""Search engine architectures and scalability"", ""Peer-to-peer retrieval""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,81,"[""Information systems"", ""Information retrieval"", ""Search engine architectures and scalability"", ""Search engine indexing""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,82,"[""Information systems"", ""Information retrieval"", ""Specialized information retrieval"", ""Multimedia and multimodal retrieval""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,83,"[""Information systems"", ""Information storage systems"", ""Record storage systems"", ""Record storage alternatives""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,84,"[""Information systems"", ""Information storage systems"", ""Storage architectures"", ""Distributed storage""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,85,"[""Information systems"", ""Information storage systems"", ""Storage architectures"", ""Storage network architectures""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,86,"[""Information systems"", ""Information systems applications"", ""Data mining"", ""Clustering""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,87,"[""Information systems"", ""Information systems applications"", ""Decision support systems"", ""Data warehouses""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,88,"[""Information systems"", ""Information systems applications"", ""Decision support systems"", ""Expert systems""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,89,"[""Information systems"", ""Information systems applications"", ""Multimedia information systems"", ""Massively multiplayer online games""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,90,"[""Information systems"", ""Information systems applications"", ""Multimedia information systems"", ""Multimedia databases""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,91,"[""Information systems"", ""World Wide Web"", ""Web applications"", ""Internet communications tools""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,92,"[""Information systems"", ""World Wide Web"", ""Web interfaces"", ""Browsers""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,93,"[""Mathematics of computing"", ""Continuous mathematics"", ""Topology"", ""Geometric topology""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,94,"[""Mathematics of computing"", ""Discrete mathematics"", ""Graph theory"", ""Graph algorithms""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,95,"[""Mathematics of computing"", ""Mathematical analysis"", ""Numerical analysis"", ""Computations on matrices""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,96,"[""Mathematics of computing"", ""Probability and statistics"", ""Statistical paradigms"", ""Queueing theory""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,97,"[""Networks"", ""Network components"", ""Intermediate nodes"", ""Routers""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,98,"[""Networks"", ""Network properties"", ""Network range"", ""Local area networks""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,99,"[""Networks"", ""Network protocols"", ""Network layer protocols"", ""Routing protocols""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,100,"[""Networks"", ""Network protocols"", ""Protocol correctness"", ""Protocol testing and verification""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,101,"[""Social and professional topics"", ""Professional topics"", ""Computing and business"", ""Computer supported cooperative work""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,102,"[""Social and professional topics"", ""Professional topics"", ""Computing education"", ""Accreditation""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,103,"[""Social and professional topics"", ""Professional topics"", ""Computing education"", ""Computing education programs""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,104,"[""Social and professional topics"", ""Professional topics"", ""Computing education"", ""Model curricula""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,105,"[""Social and professional topics"", ""Professional topics"", ""Computing profession"", ""Assistive technologies""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,106,"[""Social and professional topics"", ""Professional topics"", ""Computing profession"", ""Codes of ethics""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,107,"[""Social and professional topics"", ""Professional topics"", ""Computing profession"", ""Computing occupations""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,108,"[""Social and professional topics"", ""Professional topics"", ""Management of computing and information systems"", ""Implementation management""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,109,"[""Social and professional topics"", ""Professional topics"", ""Management of computing and information systems"", ""Information system economics""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,110,"[""Social and professional topics"", ""Professional topics"", ""Management of computing and information systems"", ""Project and people management""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,111,"[""Social and professional topics"", ""Professional topics"", ""Management of computing and information systems"", ""Software management""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,112,"[""Social and professional topics"", ""Professional topics"", ""Management of computing and information systems"", ""System management""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,113,"[""Software and its engineering"", ""Software creation and management"", ""Collaboration in software development"", ""Programming teams""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,114,"[""Software and its engineering"", ""Software creation and management"", ""Designing software"", ""Requirements analysis""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,115,"[""Software and its engineering"", ""Software creation and management"", ""Designing software"", ""Software implementation planning""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,116,"[""Software and its engineering"", ""Software creation and management"", ""Software development process management"", ""Software development methods""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,117,"[""Software and its engineering"", ""Software creation and management"", ""Software development techniques"", ""Error handling and recovery""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,118,"[""Software and its engineering"", ""Software creation and management"", ""Software development techniques"", ""Reusability""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,119,"[""Software and its engineering"", ""Software creation and management"", ""Software post-development issues"", ""Documentation""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,120,"[""Software and its engineering"", ""Software creation and management"", ""Software post-development issues"", ""Software reverse engineering""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,121,"[""Software and its engineering"", ""Software creation and management"", ""Software verification and validation"", ""Formal software verification""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,122,"[""Software and its engineering"", ""Software creation and management"", ""Software verification and validation"", ""Process validation""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,123,"[""Software and its engineering"", ""Software creation and management"", ""Software verification and validation"", ""Software defect analysis""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,124,"[""Software and its engineering"", ""Software notations and tools"", ""Compilers"", ""Runtime environments""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,125,"[""Software and its engineering"", ""Software notations and tools"", ""Compilers"", ""Source code generation""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,126,"[""Software and its engineering"", ""Software notations and tools"", ""Context specific languages"", ""Domain specific languages""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,127,"[""Software and its engineering"", ""Software notations and tools"", ""Context specific languages"", ""Specialized application languages""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,128,"[""Software and its engineering"", ""Software notations and tools"", ""Context specific languages"", ""Visual languages""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,129,"[""Software and its engineering"", ""Software notations and tools"", ""Development frameworks and environments"", ""Integrated and visual development environments""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,130,"[""Software and its engineering"", ""Software notations and tools"", ""Development frameworks and environments"", ""Object oriented frameworks""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,131,"[""Software and its engineering"", ""Software notations and tools"", ""General programming languages"", ""Language features""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,132,"[""Software and its engineering"", ""Software notations and tools"", ""General programming languages"", ""Language types""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,133,"[""Software and its engineering"", ""Software notations and tools"", ""System description languages"", ""Specification languages""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,134,"[""Software and its engineering"", ""Software organization and properties"", ""Contextual software domains"", ""Operating systems""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,135,"[""Software and its engineering"", ""Software organization and properties"", ""Extra-functional properties"", ""Interoperability""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,136,"[""Software and its engineering"", ""Software organization and properties"", ""Extra-functional properties"", ""Software fault tolerance""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,137,"[""Software and its engineering"", ""Software organization and properties"", ""Extra-functional properties"", ""Software performance""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,138,"[""Software and its engineering"", ""Software organization and properties"", ""Extra-functional properties"", ""Software reliability""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,139,"[""Software and its engineering"", ""Software organization and properties"", ""Software functional properties"", ""Correctness""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,140,"[""Software and its engineering"", ""Software organization and properties"", ""Software functional properties"", ""Formal methods""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,141,"[""Software and its engineering"", ""Software organization and properties"", ""Software system structures"", ""Abstraction, modeling and modularity""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,142,"[""Software and its engineering"", ""Software organization and properties"", ""Software system structures"", ""Distributed systems organizing principles""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,143,"[""Software and its engineering"", ""Software organization and properties"", ""Software system structures"", ""Software architectures""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,144,"[""Theory of computation"", ""Design and analysis of algorithms"", ""Algorithm design techniques"", ""Dynamic programming""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,145,"[""Theory of computation"", ""Design and analysis of algorithms"", ""Online algorithms"", ""Online learning algorithms""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,146,"[""Theory of computation"", ""Semantics and reasoning"", ""Program reasoning"", ""Abstraction""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,147,"[""Theory of computation"", ""Semantics and reasoning"", ""Program reasoning"", ""Program verification""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,148,"[""Theory of computation"", ""Theory and algorithms for application domains"", ""Database theory"", ""Database query languages (principles)""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,149,"[""Theory of computation"", ""Theory and algorithms for application domains"", ""Database theory"", ""Database query processing and optimization (theory)""]",outputs/real_extensions/scihtc_depth4/selected_records.csv
+scihtc,150,"[""Theory of computation"", ""Theory and algorithms for application domains"", ""Database theory"", ""Theory of database privacy and security""]",outputs/real_extensions/scihtc_depth4/selected_records.csv

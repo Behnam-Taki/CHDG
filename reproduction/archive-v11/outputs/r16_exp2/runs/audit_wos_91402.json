@@ -1,0 +1,12 @@
+{
+  "corpus": "wos",
+  "seed": 91402,
+  "profile_root_sha256": "5accd7f18e2035b6350e4859af85f09ecb440be734e12e4d193aafe88253c5fe",
+  "leaves_with_verified_rates": 110,
+  "n_tasks": 24,
+  "n_collections": 42,
+  "n_documents": 4200,
+  "elapsed_seconds": 78.67,
+  "exact_native_feature_and_score_check": true,
+  "warnings": {}
+}

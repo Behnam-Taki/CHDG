@@ -1,0 +1,15 @@
+{
+  "docs": 48000,
+  "verified_trees": 15,
+  "warnings": 0,
+  "nonzero_pair_collisions": 0,
+  "category_proposals": {
+    "fallback_logtilt": 151,
+    "legacy_newton": 3449
+  },
+  "warning_descriptions": {},
+  "pair_fits": 2040,
+  "primary_fits": 2040,
+  "old_tree_diagnostic_fits": 0,
+  "protocol_sha256": "9900b4e051bc156ca83ec0ed444c6b2c59674105a622ba14f9f9a2fa33807aab"
+}

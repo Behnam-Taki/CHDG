@@ -1,0 +1,29 @@
+{
+  "models": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    99
+  ],
+  "n_models": 8,
+  "jointly_increasing": [
+    1,
+    4,
+    16,
+    64,
+    99
+  ],
+  "illustrative_model": 1,
+  "strict_ae": 5,
+  "strict_accuracy": 7,
+  "ae_rises_2_to_3": 6,
+  "document_sets_verified": 256,
+  "distinct_directional_comparisons": 2048,
+  "classification_tasks": 1088,
+  "native_checks": 24,
+  "max_native_discrepancy": 0.0
+}

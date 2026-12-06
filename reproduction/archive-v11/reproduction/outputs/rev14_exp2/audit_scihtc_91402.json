@@ -1,0 +1,26 @@
+{
+  "corpus": "scihtc",
+  "seed": 91402,
+  "root_sha256": "5accd7f18e2035b6350e4859af85f09ecb440be734e12e4d193aafe88253c5fe",
+  "depth": 4,
+  "leaves": 151,
+  "edges": 286,
+  "internal_nodes": 136,
+  "unary_nodes": 62,
+  "min_fanout": 1,
+  "max_fanout": 11,
+  "distinct_pairs": 11325,
+  "max_count_direct_residual_7_checks": 1.3644640972643174e-13,
+  "max_poisson_edge_kl_residual": 0.0016094492463167853,
+  "counts_by_level": {
+    "1": 11,
+    "2": 38,
+    "3": 86,
+    "4": 151
+  },
+  "categorical_updates": 2288,
+  "categorical_routes": {
+    "legacy_newton": 2155,
+    "fallback_logtilt": 133
+  }
+}

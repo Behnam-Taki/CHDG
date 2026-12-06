@@ -1,0 +1,4 @@
+corpus,n_pairs,correct,distinct_docs,min_task_accuracy,max_task_accuracy
+default42,5,357,500,0.61,0.94
+default43,5,337,500,0.47,0.85
+cfgA,3,245,300,0.71,0.88

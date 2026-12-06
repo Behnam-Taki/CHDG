@@ -1,0 +1,42 @@
+{
+  "kind": "Experiment 3, matched design with both fixed-control settings recovered from experiments.tex. Design recorded before collecting the two additional alpha=3 initial-scale settings.",
+  "settings": {
+    "10": [
+      2,
+      4
+    ],
+    "65": [
+      2,
+      5
+    ],
+    "106": [
+      2,
+      3
+    ],
+    "9031": [
+      0.125,
+      3
+    ],
+    "9032": [
+      0.5,
+      3
+    ]
+  },
+  "columns": [
+    "initial_scale",
+    "decay"
+  ],
+  "common_new_tree_seeds": [
+    91001,
+    91002,
+    91003
+  ],
+  "specific_old_tree_diagnostics": [],
+  "pair_plan": "All 120 unordered distinct leaf pairs and 16 same-leaf controls per tree. Height h=1,2,3,4 has 8,16,32,64 pairs. Ascending binary leaf IDs, no pair repeats. Two independent groups from the same leaf for h=0; all h>0 tasks use the primary groups. Equal-weight pairs within height, then equal-weight trees. The three common tree seeds across five settings support matched comparisons; the two pre-existing 106 trees are diagnostics and excluded from the main aggregate. No replacements, no success-based stopping.",
+  "sample_and_split": "100 documents per leaf and group (2 groups x 16 leaves = 3200 distinct draws per tree). Outer split first 80 for train, last 20 for held-out test per group. Each pair uses 160 training and 40 test documents, fixed across comparisons for each leaf. Pseudorandom independent collection seeds predetermined as tree_seed*1000+11*leaf+group+1000000. With fixed model tree and leaf, document streams are independent of sampling of other leaves.",
+  "estimator": "Original language-agnostic normalised character frequencies, top 800 training-set ngrams of lengths 2-4, and ten original statistics. Vocabularies are fitted separately to each pair's training texts. Fixed sklearn LogisticRegression(liblinear, seed=42, max_iter=1000). Primary outcome external test accuracy only. Caching per-document ngram counts, original statistical features, and training-group counts does not share fitted vocabularies across pairs. Compare against original evaluator for one h=3 pair per tree before scoring its remaining pairs. Fixed standard label orientation lower leaf ID class 0; example order inner training concatenates class 0 then 1. Legacy ancillary CV was not used for model choice and is omitted. No AE in this diagnostic.",
+  "generator": "Original corrected Exp1 local parent-safe categorical, state-0 Markov, bounded categorical solver from exp1_fresh. Four POS labels in noun, adj, adv, verb order, two lexical banks, binary depth 4. Regenerate each setting/seed pair, without deserializing archived pickles. For old seeds verify generated_model_description SHA256 against original scored trees. All pair scheduler and splits are new, and do not exactly reproduce historical evaluator or its archived tree.",
+  "estimands": "Average externally tested accuracy for each LCA level, with equal weight per within-level pair and then per tree seed. Report the two curves varying d0 at alpha=3 and the previous alpha sweep. A level trend or across-setting trend is reported only where supported by these results.",
+  "technical_integrity": "Hash model descriptions, leaf collections and fixed splits. Check text collisions between training and held-out pools per pair; fail visibly on error. PYTHONHASHSEED=0, one numerical-library thread/process; no programming-level timeout or outcome threshold. Report every designated run and any failures.",
+  "records": "Original cases 10,65,106 for common seeds already measured under identical evaluation, including the shared d0=2, alpha=3 reference. New IDs 9031 (0.125,3) and 9032 (0.5,3) and same three common seeds must all run before interpretation. All outcomes retained. IDs serve only as local design labels."
+}

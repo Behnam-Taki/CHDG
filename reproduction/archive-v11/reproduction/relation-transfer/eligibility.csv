@@ -1,0 +1,48 @@
+pair,first,second,parent,available_a,available_b,blocks,test_pairs
+scihtc_depth4_h1_029,0,1,"[""Applied computing"", ""Computers in other domains"", ""Personal computers and PC applications""]",29,10,2,8
+scihtc_depth4_h1_037,2,3,"[""Applied computing"", ""Document management and text processing"", ""Document capture""]",4,8,1,4
+scihtc_depth4_h1_022,4,5,"[""Applied computing"", ""Document management and text processing"", ""Document preparation""]",5,24,1,4
+scihtc_depth4_h1_046,8,9,"[""Computer systems organization"", ""Architectures"", ""Other architectures""]",7,8,1,4
+scihtc_depth4_h1_077,11,12,"[""Computer systems organization"", ""Architectures"", ""Parallel architectures""]",11,26,2,8
+scihtc_depth4_h1_053,13,14,"[""Computer systems organization"", ""Embedded and cyber-physical systems"", ""Robotics""]",13,11,2,8
+scihtc_depth4_h1_008,15,16,"[""Computing methodologies"", ""Artificial intelligence"", ""Computer vision""]",89,24,6,24
+scihtc_depth4_h1_057,17,18,"[""Computing methodologies"", ""Artificial intelligence"", ""Computer vision""]",92,60,15,60
+scihtc_depth4_h1_013,20,21,"[""Computing methodologies"", ""Artificial intelligence"", ""Distributed artificial intelligence""]",15,50,3,12
+scihtc_depth4_h1_063,28,29,"[""Computing methodologies"", ""Computer graphics"", ""Graphics systems and interfaces""]",13,96,3,12
+scihtc_depth4_h1_005,30,31,"[""Computing methodologies"", ""Computer graphics"", ""Image manipulation""]",15,22,3,12
+scihtc_depth4_h1_061,33,34,"[""Computing methodologies"", ""Computer graphics"", ""Shape modeling""]",18,6,1,4
+scihtc_depth4_h1_027,35,36,"[""Computing methodologies"", ""Machine learning"", ""Learning paradigms""]",11,37,2,8
+scihtc_depth4_h1_000,38,39,"[""Computing methodologies"", ""Machine learning"", ""Machine learning approaches""]",24,7,1,4
+scihtc_depth4_h1_068,40,41,"[""Computing methodologies"", ""Machine learning"", ""Machine learning approaches""]",12,14,3,12
+scihtc_depth4_h1_012,42,43,"[""Computing methodologies"", ""Modeling and simulation"", ""Model development and analysis""]",22,77,5,20
+scihtc_depth4_h1_047,48,49,"[""Hardware"", ""Electronic design automation"", ""Physical design (EDA)""]",12,31,3,12
+scihtc_depth4_h1_090,51,52,"[""Hardware"", ""Integrated circuits"", ""Logic circuits""]",13,8,2,8
+scihtc_depth4_h1_010,57,58,"[""Human-centered computing"", ""Human computer interaction (HCI)"", ""Interaction devices""]",17,44,4,16
+scihtc_depth4_h1_055,60,61,"[""Human-centered computing"", ""Human computer interaction (HCI)"", ""Interaction paradigms""]",104,56,14,56
+scihtc_depth4_h1_052,62,63,"[""Human-centered computing"", ""Human computer interaction (HCI)"", ""Interaction paradigms""]",15,42,3,12
+scihtc_depth4_h1_035,67,68,"[""Human-centered computing"", ""Interaction design"", ""Interaction design process and methods""]",18,69,4,16
+scihtc_depth4_h1_031,70,71,"[""Information systems"", ""Data management systems"", ""Data structures""]",8,18,2,8
+scihtc_depth4_h1_023,73,74,"[""Information systems"", ""Data management systems"", ""Database management system engines""]",54,28,7,28
+scihtc_depth4_h1_065,76,77,"[""Information systems"", ""Information retrieval"", ""Retrieval tasks and goals""]",14,34,3,12
+scihtc_depth4_h1_093,79,80,"[""Information systems"", ""Information retrieval"", ""Search engine architectures and scalability""]",17,11,2,8
+scihtc_depth4_h1_016,84,85,"[""Information systems"", ""Information storage systems"", ""Storage architectures""]",7,8,1,4
+scihtc_depth4_h1_014,87,88,"[""Information systems"", ""Information systems applications"", ""Decision support systems""]",14,13,3,12
+scihtc_depth4_h1_092,89,90,"[""Information systems"", ""Information systems applications"", ""Multimedia information systems""]",14,11,2,8
+scihtc_depth4_h1_083,102,103,"[""Social and professional topics"", ""Professional topics"", ""Computing education""]",4,347,1,4
+scihtc_depth4_h1_086,105,106,"[""Social and professional topics"", ""Professional topics"", ""Computing profession""]",8,8,2,8
+scihtc_depth4_h1_038,108,109,"[""Social and professional topics"", ""Professional topics"", ""Management of computing and information systems""]",12,15,3,12
+scihtc_depth4_h1_056,110,111,"[""Social and professional topics"", ""Professional topics"", ""Management of computing and information systems""]",87,67,16,64
+scihtc_depth4_h1_095,114,115,"[""Software and its engineering"", ""Software creation and management"", ""Designing software""]",38,85,9,36
+scihtc_depth4_h1_044,117,118,"[""Software and its engineering"", ""Software creation and management"", ""Software development techniques""]",10,21,2,8
+scihtc_depth4_h1_026,119,120,"[""Software and its engineering"", ""Software creation and management"", ""Software post-development issues""]",11,31,2,8
+scihtc_depth4_h1_096,121,122,"[""Software and its engineering"", ""Software creation and management"", ""Software verification and validation""]",27,15,3,12
+scihtc_depth4_h1_048,124,125,"[""Software and its engineering"", ""Software notations and tools"", ""Compilers""]",9,24,2,8
+scihtc_depth4_h1_062,126,127,"[""Software and its engineering"", ""Software notations and tools"", ""Context specific languages""]",23,13,3,12
+scihtc_depth4_h1_024,129,130,"[""Software and its engineering"", ""Software notations and tools"", ""Development frameworks and environments""]",44,13,3,12
+scihtc_depth4_h1_069,131,132,"[""Software and its engineering"", ""Software notations and tools"", ""General programming languages""]",236,211,52,208
+scihtc_depth4_h1_020,135,136,"[""Software and its engineering"", ""Software organization and properties"", ""Extra-functional properties""]",8,10,2,8
+scihtc_depth4_h1_091,137,138,"[""Software and its engineering"", ""Software organization and properties"", ""Extra-functional properties""]",6,10,1,4
+scihtc_depth4_h1_030,139,140,"[""Software and its engineering"", ""Software organization and properties"", ""Software functional properties""]",3,64,0,0
+scihtc_depth4_h1_007,141,142,"[""Software and its engineering"", ""Software organization and properties"", ""Software system structures""]",6,263,1,4
+scihtc_depth4_h1_085,146,147,"[""Theory of computation"", ""Semantics and reasoning"", ""Program reasoning""]",10,30,2,8
+scihtc_depth4_h1_072,148,149,"[""Theory of computation"", ""Theory and algorithms for application domains"", ""Database theory""]",12,5,1,4

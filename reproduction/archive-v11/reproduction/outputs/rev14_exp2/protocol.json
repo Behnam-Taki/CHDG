@@ -1,0 +1,11 @@
+{
+ "objective":"Test whether the symbolic construction and the paragraph/sentence count signal carry over from the complete binary tree to empirical class-path topologies.",
+ "unit":"The prefix tree of every retained leaf path in the support selected for the real-corpus comparison. Preserve unary nodes, all paths, all depths and branching degrees in that support. All nodes are identified by full path prefixes.",
+ "corpora":["wos","amazon","dbpedia","scihtc"],
+ "seeds":[91401,91402,91403],
+ "generator":{"initial_scale":2,"decay":4,"num_pos":4,"lexical_banks":2,"traversal":"breadth first, lexicographic child labels","repairs":"identical corrected symbolic child generator used by Experiment 1, including parent-safe categorical and bounded fallback"},
+ "metric":"Equal-prior Bayes accuracy using only the joint paragraph/sentence counts; enumerate every unordered distinct-leaf pair, compute analytically conditional on the generated tree. Same-leaf theoretical accuracy = 0.5, do not include in strict increase summaries. Truncate paragraph count upper tail at at most 1e-12 probability under each law, use Poisson CDF for sentence totals without truncation.",
+ "weighting":"equal leaf pairs within each LCA level in each tree; equal trees within each topology; report all means, numbers of strictly increasing seed profiles and range of root-minus-sibling contrast; use three common seeds across topologies",
+ "scope":"This contrasts a fixed symbolic generator under four topologies. Does not train on corpus text or measure corpus fidelity. No parameter search, outcome-based exclusions or replacement of seeds.",
+ "sampling":"No documents drawn; no classifier fitted. Words, word lengths and transition probabilities are generated as usual in building the symbolic models, but do not enter this count observer."
+}

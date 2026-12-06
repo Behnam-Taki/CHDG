@@ -1,0 +1,28 @@
+{
+  "source_document_overlap": 0,
+  "child_decisions_checked": 3326,
+  "global_unique_official_documents": 10344,
+  "numeric_checks": {
+    "source42": {
+      "calibration_inputs": 800,
+      "test_score_ties_at_cutoff": 0,
+      "automatic_test_assignments": 2830,
+      "automatic_test_errors": 600,
+      "calibration_scores_equal_cutoff": 0
+    },
+    "target_dev": {
+      "calibration_inputs": 3258,
+      "test_score_ties_at_cutoff": 0,
+      "automatic_test_assignments": 2516,
+      "automatic_test_errors": 496,
+      "calibration_scores_equal_cutoff": 0
+    },
+    "test_budget_oracle": {
+      "calibration_inputs": 3326,
+      "test_score_ties_at_cutoff": 0,
+      "automatic_test_assignments": 2494,
+      "automatic_test_errors": 483,
+      "calibration_scores_equal_cutoff": 0
+    }
+  }
+}

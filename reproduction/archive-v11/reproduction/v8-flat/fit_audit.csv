@@ -1,0 +1,4 @@
+model,iterations,warnings
+word_logistic,31,
+kernel_svm,161,
+lsa_mlp,1146,

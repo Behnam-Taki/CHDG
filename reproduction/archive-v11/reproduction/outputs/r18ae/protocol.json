@@ -1,0 +1,8 @@
+{
+  "model_ids": [1,2,4,8,16,32,64,99],
+  "version": "before new autoencoder scores",
+  "selection": "Report the lowest numeric model ID in the eight-model fixed classification panel that is strictly increasing at every step from LCA level 0 through 4 for both authentic metrics. This is a deliberately selected illustration. Tabulate all eight complete profiles regardless of outcome, including model 2's previously reported decrease and any new exceptions.",
+  "protocol": "Reuse the complete pre-existing model-2 AE entry point with model-specific archive pathways, original numeric ID, configurable process count and separate output directories. No changes to estimator, collection hashes and splits, input features, scaler, stopping rules, native validation, exact source-to-target direction counts, level aggregation or plotted statistic. All 16 source laws and all 16 target laws are used; group 0 for sources and distinct-leaf targets, group 1 for same-leaf held-out target. The 32 collections per model must match the previous classification corpus digests.",
+  "input": "Frozen eight-tree screen, including pre-selected 16-leaf binary subtrees from ternary trees. All generated data are fresh fixed-seed draws of 100 documents per collection from the stored laws under the corrected observation sampler. Source-only AE fitting uses all 100 documents, including internal validation; target scoring uses separate observations. Classifier uses the existing 80+20 split per collection.",
+  "fallback": "No enforcement of a curve ordering, smoothing, changes to direction or alternative statistics. Report the result if none qualifies."
+}

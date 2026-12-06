@@ -1,0 +1,3 @@
+model,n,parents,supplied_leaf_count,correct_parent_count,routed_leaf_count,supplied_leaf_accuracy,parent_accuracy,routed_leaf_accuracy,routing_gap_pp,activation,max_steps,gate_steps,gate_reached_step_limit
+lsa_mlp,2921,42,2217,1082,838,0.7589866484080794,0.3704210886682643,0.2868880520369736,47.209859637110576,relu,2000,2000,True
+lsa_mlp,2921,42,2217,1113,866,0.7589866484080794,0.3810338925025676,0.296473810338925,46.25128380691544,relu,8000,8000,True

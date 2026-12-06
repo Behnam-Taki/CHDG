@@ -1,0 +1,7 @@
+scope,family,edges,components,maximum_absolute_error_nats,median_absolute_error_nats,above_1e_4_nats,above_1_percent,above_10_percent,edges_above_10_percent,trees_above_10_percent
+all_edges,categorical,510,3750,3.8576582706370233,1.5114319618786398e-08,171,170,167,138,8
+all_edges,gaussian,510,1530,1.3322676295501878e-15,5.551115123125783e-17,0,0,0,0,0
+all_edges,poisson,510,1020,0.06237413819005998,7.099169663429827e-05,347,59,5,5,2
+evaluated_subtrees,categorical,240,1770,3.6171305470843196,1.2807168683209857e-08,107,106,103,82,8
+evaluated_subtrees,gaussian,240,720,1.3322676295501878e-15,5.551115123125783e-17,0,0,0,0,0
+evaluated_subtrees,poisson,240,480,0.06237413819005998,6.587525259060811e-05,164,19,5,5,2

@@ -1,0 +1,24 @@
+{
+  "config": 106,
+  "seed": 91002,
+  "model_description_sha256": "7c4935b7d75a6332df07e54c44430e04a844fd649397f02839afc3e4a1899185",
+  "categorical_route_counts": {
+    "fallback_logtilt": 9,
+    "legacy_newton": 231
+  },
+  "full_text_feature_and_score_equivalence_checked_pair": [
+    0,
+    4
+  ],
+  "equivalence": true,
+  "n_docs": 3200,
+  "n_pairs": 136,
+  "versions": [
+    "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "2.3.5",
+    "1.17.0",
+    "1.8.0"
+  ],
+  "warnings": {},
+  "elapsed_seconds": 70.87562446999982
+}

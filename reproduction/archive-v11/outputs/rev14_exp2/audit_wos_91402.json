@@ -1,0 +1,24 @@
+{
+  "corpus": "wos",
+  "seed": 91402,
+  "root_sha256": "5accd7f18e2035b6350e4859af85f09ecb440be734e12e4d193aafe88253c5fe",
+  "depth": 2,
+  "leaves": 110,
+  "edges": 117,
+  "internal_nodes": 8,
+  "unary_nodes": 0,
+  "min_fanout": 7,
+  "max_fanout": 35,
+  "distinct_pairs": 5995,
+  "max_count_direct_residual_7_checks": 8.848477506262498e-14,
+  "max_poisson_edge_kl_residual": 0.0016094492463167853,
+  "counts_by_level": {
+    "1": 7,
+    "2": 110
+  },
+  "categorical_updates": 936,
+  "categorical_routes": {
+    "legacy_newton": 826,
+    "fallback_logtilt": 110
+  }
+}

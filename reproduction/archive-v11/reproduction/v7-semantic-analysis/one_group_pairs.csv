@@ -1,0 +1,2 @@
+corpus,leaf_a,leaf_b,registered_changes,group,number_fixed,n,correct,a_repeat_proxy,b_repeat_proxy,shared_personas,shared_persona_docs,equal_persona_and_leaf_accuracy,common_seed_triples
+default43,root.#2.#1.#1.#1,root.#2.#1.#1.#2,"{""repetition"": [0.5, 0.2], ""adjective_density"": [0.95, 0.65]}",style,58,100,85,0.04427642587913081,0.04251349756696024,18,53,0.8263888888888888,0

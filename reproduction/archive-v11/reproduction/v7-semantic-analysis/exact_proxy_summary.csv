@@ -1,0 +1,5 @@
+corpus,null,tests,group_size,discoveries
+cfgA,tree,38,32768,0
+default42,tree,35,32768,0
+default42,tree_and_batch,35,512,0
+default43,tree,25,32768,0

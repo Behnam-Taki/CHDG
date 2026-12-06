@@ -1,0 +1,18 @@
+{
+  "folds_matched": 605,
+  "pair_tasks": 121,
+  "item_predictions": 12100,
+  "scipy_note": "No inferential tests.",
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "targets": [
+    0.75,
+    0.6,
+    0.9
+  ],
+  "source": "default42",
+  "tie_rule": "accept confidence >= threshold",
+  "calibration": "np.quantile(scores, 1 - target, method=\"linear\")",
+  "quality": "All per-fold scores agree within 1e-12; no convergence warnings."
+}

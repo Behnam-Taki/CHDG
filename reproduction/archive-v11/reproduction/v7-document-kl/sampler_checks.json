@@ -1,0 +1,66 @@
+[
+  {
+    "model": 1,
+    "explicit_bank_and_pos_log_residual": 0.0,
+    "first_word_p": 0.4983347638293364,
+    "independent_draws": 384,
+    "first_word_observed": 0.4739583333333333,
+    "first_word_standardized_deviation": -0.9553623619263587
+  },
+  {
+    "model": 2,
+    "explicit_bank_and_pos_log_residual": 1.7763568394002505e-15,
+    "first_word_p": 0.4943548216442541,
+    "independent_draws": 384,
+    "first_word_observed": 0.4973958333333333,
+    "first_word_standardized_deviation": 0.11919042801377873
+  },
+  {
+    "model": 4,
+    "explicit_bank_and_pos_log_residual": 1.7763568394002505e-15,
+    "first_word_p": 0.4983463924235616,
+    "independent_draws": 384,
+    "first_word_observed": 0.4947916666666667,
+    "first_word_standardized_deviation": -0.13931699038260076
+  },
+  {
+    "model": 8,
+    "explicit_bank_and_pos_log_residual": 1.7763568394002505e-15,
+    "first_word_p": 0.49990298110771214,
+    "independent_draws": 384,
+    "first_word_observed": 0.4817708333333333,
+    "first_word_standardized_deviation": -0.7106321731854023
+  },
+  {
+    "model": 16,
+    "explicit_bank_and_pos_log_residual": 0.0,
+    "first_word_p": 0.4937490543335767,
+    "independent_draws": 384,
+    "first_word_observed": 0.484375,
+    "first_word_standardized_deviation": -0.36741511312891484
+  },
+  {
+    "model": 32,
+    "explicit_bank_and_pos_log_residual": 0.0,
+    "first_word_p": 0.4969607605415433,
+    "independent_draws": 384,
+    "first_word_observed": 0.4270833333333333,
+    "first_word_standardized_deviation": -2.7386752538026062
+  },
+  {
+    "model": 64,
+    "explicit_bank_and_pos_log_residual": 0.0,
+    "first_word_p": 0.4986161530095152,
+    "independent_draws": 384,
+    "first_word_observed": 0.4817708333333333,
+    "first_word_standardized_deviation": -0.6602015327909947
+  },
+  {
+    "model": 99,
+    "explicit_bank_and_pos_log_residual": 0.0,
+    "first_word_p": 0.49941446205256385,
+    "independent_draws": 384,
+    "first_word_observed": 0.5208333333333334,
+    "first_word_standardized_deviation": 0.8394454636836325
+  }
+]

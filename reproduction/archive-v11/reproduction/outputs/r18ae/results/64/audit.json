@@ -1,0 +1,114 @@
+{
+  "model_id": 64,
+  "wall_seconds": 261.2459997390001,
+  "pool_hashes_verified": 32,
+  "distinct_source_fits": 16,
+  "directed_pairs": 256,
+  "baseline_controls": 16,
+  "distinct_leaf_directions": 240,
+  "matched_classifier_canonical_pairs": 136,
+  "max_native_check_absolute_error": 0.0,
+  "native_fits_for_validation": 3,
+  "source_diagnostics": [
+    {
+      "source_slot": 0,
+      "fit_iterations": 77,
+      "dimension": 639,
+      "warnings": {}
+    },
+    {
+      "source_slot": 1,
+      "fit_iterations": 78,
+      "dimension": 639,
+      "warnings": {}
+    },
+    {
+      "source_slot": 2,
+      "fit_iterations": 63,
+      "dimension": 639,
+      "warnings": {}
+    },
+    {
+      "source_slot": 3,
+      "fit_iterations": 58,
+      "dimension": 639,
+      "warnings": {}
+    },
+    {
+      "source_slot": 4,
+      "fit_iterations": 73,
+      "dimension": 639,
+      "warnings": {}
+    },
+    {
+      "source_slot": 5,
+      "fit_iterations": 70,
+      "dimension": 639,
+      "warnings": {}
+    },
+    {
+      "source_slot": 6,
+      "fit_iterations": 64,
+      "dimension": 639,
+      "warnings": {}
+    },
+    {
+      "source_slot": 7,
+      "fit_iterations": 65,
+      "dimension": 639,
+      "warnings": {}
+    },
+    {
+      "source_slot": 8,
+      "fit_iterations": 100,
+      "dimension": 639,
+      "warnings": {}
+    },
+    {
+      "source_slot": 9,
+      "fit_iterations": 20,
+      "dimension": 639,
+      "warnings": {}
+    },
+    {
+      "source_slot": 10,
+      "fit_iterations": 22,
+      "dimension": 639,
+      "warnings": {}
+    },
+    {
+      "source_slot": 11,
+      "fit_iterations": 20,
+      "dimension": 639,
+      "warnings": {}
+    },
+    {
+      "source_slot": 12,
+      "fit_iterations": 70,
+      "dimension": 638,
+      "warnings": {}
+    },
+    {
+      "source_slot": 13,
+      "fit_iterations": 63,
+      "dimension": 638,
+      "warnings": {}
+    },
+    {
+      "source_slot": 14,
+      "fit_iterations": 60,
+      "dimension": 638,
+      "warnings": {}
+    },
+    {
+      "source_slot": 15,
+      "fit_iterations": 24,
+      "dimension": 639,
+      "warnings": {}
+    }
+  ],
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "scikit_learn": "1.8.0",
+  "numpy": "2.3.5",
+  "input_manifest_sha256": "bca0407f400d6c3c060c293bb0bb042ee22e7ed27e74591d663dd50b694a9dba"
+}

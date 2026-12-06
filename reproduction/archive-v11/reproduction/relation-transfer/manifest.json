@@ -1,0 +1,22 @@
+{
+  "synthetic_documents_per_fit": 800,
+  "synthetic_training_pairs_per_fit": 39600,
+  "official_train_neighbourhoods": 46,
+  "official_train_unique_documents": 368,
+  "official_train_pairs": 1288,
+  "official_test_unique_documents": 1648,
+  "official_test_pairs": 824,
+  "official_test_parents": 41,
+  "official_test_neighbourhoods": 46,
+  "feature_names": [
+    "word_cosine",
+    "char_cosine",
+    "delta_log_words",
+    "delta_ending_marks",
+    "delta_commas_colons",
+    "delta_digit_fraction",
+    "delta_uppercase_fraction"
+  ],
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5"
+}

@@ -1,0 +1,16 @@
+{
+  "train": {
+    "eligible_valid_rows": 3760,
+    "retained": 3760
+  },
+  "dev": {
+    "eligible_valid_rows": 3277,
+    "earlier_split_overlap": 19,
+    "retained": 3258
+  },
+  "test": {
+    "eligible_valid_rows": 3336,
+    "earlier_split_overlap": 10,
+    "retained": 3326
+  }
+}

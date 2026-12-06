@@ -1,0 +1,4 @@
+source_slot,target_slot,lca_level,maximum_absolute_discrepancy,reconstruction_mse,mae_error,max_error,min_error,std_error
+0,0,0,0.0,0.0,0.0,0.0,0.0,0.0
+0,4,3,0.0,0.0,0.0,0.0,0.0,0.0
+15,0,4,0.0,0.0,0.0,0.0,0.0,0.0

@@ -1,0 +1,33 @@
+{
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scikit_learn": "1.8.0",
+  "logistic_regression_parameters": {
+    "C": 10.0,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": 0.0,
+    "max_iter": 1000,
+    "n_jobs": null,
+    "penalty": "deprecated",
+    "random_state": null,
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "input_sha256": {
+    "upload/texts.jsonl": "239e17497d1acfbdbdb9b85ce66e081b1c5066f2f6920efaec885be95ddff228",
+    "upload/embeddings.npz": "1cc90523c69e069da35f9a1929ee7a165e1b505206a61368377b2b7ebc32b50e",
+    "intake/batch_08/s4_hier_classification.py": "ae25c4edf3a2614223765003f55da38ce1260ef382593e195069abfb45daaccc"
+  },
+  "runner_command": "s4_hier_classification.py tmp/results_draft_s4 --repeats 3 --C 10 --jobs 2",
+  "thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  }
+}

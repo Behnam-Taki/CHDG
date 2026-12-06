@@ -1,0 +1,12 @@
+{
+  "corpus": "scihtc",
+  "seed": 91401,
+  "profile_root_sha256": "4631b8bf04f37773e53bc7d9f80cf9f73cc968754583f4dfa51a1b8a61041e59",
+  "leaves_with_verified_rates": 151,
+  "n_tasks": 40,
+  "n_collections": 66,
+  "n_documents": 6600,
+  "elapsed_seconds": 82.17,
+  "exact_native_feature_and_score_check": true,
+  "warnings": {}
+}

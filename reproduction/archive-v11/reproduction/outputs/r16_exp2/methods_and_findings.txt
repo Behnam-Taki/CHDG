@@ -1,0 +1,15 @@
+Experiment 2 asks whether the symbolic document generator produces differences between nearby and remote classes when its regular binary tree is replaced by the observed prefix trees of four empirical class-path inventories. These four panels concern fresh symbolic documents, all generated independently of corpus text. The supplied Amazon Reviews paths run through all three provided category columns. Retained leaf supports: Amazon Reviews 105 (depth 3), DBpedia 213 (depth 3), Web of Science 110 (depth 2), SciHTC 151 (depth-4 projection). Preserve all prefixes of retained paths including unary nodes.
+
+We regenerated the four topologies in each of three common seed blocks, with initial scale d0=2, decay alpha=4, four parts of speech and two lexical banks. All leaf names and generated paragraph and sentence rates agreed with the previous transfer runs, and the root parameters and lexical banks were identical within each seed across the four topologies. Before generating documents, we sampled eight unordered pairs uniformly without replacement per positive LCA level, plus eight same-leaf controls per topology. Each topology used the same class pairs across three seeds.
+
+For a pair, train a linear logistic classifier on 80 symbolic documents from each collection, using train-only character and n-gram selection, and test on 20 documents per collection. A simulated document retains its training/test role across comparisons involving the same class. The two collections in a level-0 control are drawn independently from the same leaf. Each plotted point averages eight task accuracies per tree and then the three trees. The dashed line indicates chance. There are 384 fitted tasks, 65,100 newly generated documents and 15,360 decisions counting repeated uses of test documents. The profiles describe the chosen supports, sampled pairs, seeds and classifier.
+
+In a separate exhaustive count-only check, population-optimal discrimination from paragraph and total sentence count increases on average through every available positive level in each of the 12 trees, across 136,074 pair–tree instances. The main figure reports the observed performance of held-out full-document classifiers.
+
+Main held-out results (mean accuracy in increasing LCA level from 0)
+amazon 0.517708, 0.637500, 0.845833, 0.868750
+dbpedia 0.509375, 0.709375, 0.868750, 0.901042
+wos 0.476042, 0.816667, 0.918750
+scihtc 0.526042, 0.626042, 0.702083, 0.853125, 0.867708
+
+All four averaged profiles rose at every observed step. The same ordering was strict in eight of twelve seed-specific profiles. One Amazon tree tied at levels 2 and 3 (both 0.8750). Three trees decreased over their final step: Amazon seed 91402, 0.9000 to 0.871875; WoS seed 91402, 0.96875 to 0.96250; SciHTC seed 91402, 0.98125 to 0.909375. Every sampled task was retained. There were no classifier warnings or exact overlap between training and test documents within a task.

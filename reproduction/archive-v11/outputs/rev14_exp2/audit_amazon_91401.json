@@ -1,0 +1,25 @@
+{
+  "corpus": "amazon",
+  "seed": 91401,
+  "root_sha256": "4631b8bf04f37773e53bc7d9f80cf9f73cc968754583f4dfa51a1b8a61041e59",
+  "depth": 3,
+  "leaves": 105,
+  "edges": 149,
+  "internal_nodes": 45,
+  "unary_nodes": 12,
+  "min_fanout": 1,
+  "max_fanout": 15,
+  "distinct_pairs": 5460,
+  "max_count_direct_residual_7_checks": 7.038813976123492e-14,
+  "max_poisson_edge_kl_residual": 0.0013148972592520458,
+  "counts_by_level": {
+    "1": 6,
+    "2": 38,
+    "3": 105
+  },
+  "categorical_updates": 1192,
+  "categorical_routes": {
+    "legacy_newton": 1191,
+    "fallback_logtilt": 1
+  }
+}

@@ -1,0 +1,11 @@
+# Direct 84-way and routed prediction on the same abstracts
+
+This retrospective sensitivity calculation reuses the 42-parent SciHTC projection, the stored training/test manifest and the three model specifications of Appendix E. Each direct model was trained once on the official 3,360 training abstracts (40 per leaf) and predicted one of 84 leaves for each of the same 2,921 official test abstracts. No development or test label was used to change the model specifications. Both source row identifiers and SHA-256 hashes of the abstract text are verified against the manifest before fitting. After fitting, paper ID, text hash, parent and true leaf are all checked against each family’s archived routed predictions for the paired comparison.
+
+The word logistic model uses the original parent's unigram TF–IDF and logistic classifier settings and fits its vocabulary on the entire training partition. The routed word logistic models historically fitted the child vocabularies on local training subsets. The kernel SVM and latent-semantic shallow network use exactly the shared training-derived word/character features, hyperparameters and nonlinear functions of the corresponding parent and child estimators. The flat classifiers see only the 84-way training labels. In the predicted-parent condition each family supplies its own parent gate and local child models. Supplying a parent selects the same family of fitted child models. Output dimension and number of models necessarily differ between direct and routed fits.
+
+Run from this directory with the original SciHTC export in its original row order:
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python flat.py --scihtc-dir /path/to/SciHTC
+
+The script writes a case-level prediction file (IDs and hashes, no raw text), a fit-convergence audit and a summary. The interval is formed by resampling the same 42 true-parent blocks with replacement 10,000 times for both predictions, holding training and fitted models fixed. The difference is measured in percentage points, direct minus routed. Each test abstract is equally weighted in the original estimate. The rank of the fitted methods on the one corpus and representation does not establish a generic architectural advantage.

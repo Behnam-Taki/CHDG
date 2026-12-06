@@ -1,0 +1,217 @@
+{
+  "archived_module_sha256": "04aec6684c04a3f4ee094ea877ca8e68bf44d0ae2f6bf1c3d3a9e50756e0bb03",
+  "audit_settings": {
+    "REJECT_AGENT_NARRATION": true,
+    "MAX_TEXT_CHARS": 12000,
+    "MIN_LENGTH_RATIO": 0.4,
+    "MAX_LENGTH_RATIO": 2.0,
+    "min_chars": 30,
+    "reject_preamble": true
+  },
+  "leak_list_sizes": {
+    "no_names": 0,
+    "underscored_names": 42,
+    "all_registry_names": 60
+  },
+  "corpora": {
+    "default42": {
+      "tree_id": "73756e66c6783006",
+      "texts_sha256": "239e17497d1acfbdbdb9b85ce66e081b1c5066f2f6920efaec885be95ddff228",
+      "records": 800,
+      "saved_fields": [
+        "attempts",
+        "effort",
+        "fast",
+        "generated_at",
+        "key",
+        "model",
+        "node_id",
+        "persona",
+        "prompt",
+        "provider",
+        "sample_index",
+        "seed_words",
+        "text",
+        "tree_id"
+      ],
+      "dates": {
+        "2026-11-11": 404,
+        "2026-11-14": 16,
+        "2026-11-15": 380
+      },
+      "model": {
+        "cursor / grok-4.6": 800
+      },
+      "attempts": {
+        "1": 782,
+        "2": 17,
+        "3": 1
+      },
+      "min_chars": 616,
+      "max_chars": 5177,
+      "min_word_ratio": 0.8647619047619047,
+      "max_word_ratio": 1.8057142857142856,
+      "checker_outcomes": {
+        "no_names": {
+          "passed": 800
+        },
+        "underscored_names": {
+          "passed": 800
+        },
+        "all_registry_names": {
+          "parameter name leaked: nostalgia": 125,
+          "passed": 559,
+          "parameter name leaked: tension": 61,
+          "parameter name leaked: controversy": 23,
+          "parameter name leaked: warmth": 5,
+          "parameter name leaked: urgency": 10,
+          "parameter name leaked: repetition": 2,
+          "parameter name leaked: sentiment": 8,
+          "parameter name leaked: humor": 2,
+          "parameter name leaked: politeness": 3,
+          "parameter name leaked: sarcasm": 1,
+          "parameter name leaked: formality": 1
+        }
+      },
+      "literal_name_hits_by_document": {
+        "nostalgia": 128,
+        "tension": 91,
+        "controversy": 32,
+        "urgency": 10,
+        "sentiment": 10,
+        "politeness": 6,
+        "warmth": 5,
+        "repetition": 3,
+        "humor": 2,
+        "sarcasm": 1,
+        "formality": 1
+      }
+    },
+    "default43": {
+      "tree_id": "606a95f376c57634",
+      "texts_sha256": "6460df1604c6c4876a0b2d811981d0d8415ce5c19d0089fd0a4dbde861295793",
+      "records": 800,
+      "saved_fields": [
+        "attempts",
+        "effort",
+        "fast",
+        "generated_at",
+        "key",
+        "model",
+        "node_id",
+        "persona",
+        "prompt",
+        "provider",
+        "sample_index",
+        "seed_words",
+        "text",
+        "tree_id"
+      ],
+      "dates": {
+        "2026-11-17": 800
+      },
+      "model": {
+        "cursor / grok-4.6": 800
+      },
+      "attempts": {
+        "1": 793,
+        "2": 7
+      },
+      "min_chars": 406,
+      "max_chars": 2903,
+      "min_word_ratio": 0.8314285714285714,
+      "max_word_ratio": 1.502857142857143,
+      "checker_outcomes": {
+        "no_names": {
+          "passed": 800
+        },
+        "underscored_names": {
+          "passed": 800
+        },
+        "all_registry_names": {
+          "passed": 640,
+          "parameter name leaked: sentiment": 8,
+          "parameter name leaked: warmth": 26,
+          "parameter name leaked: nostalgia": 74,
+          "parameter name leaked: hedging": 2,
+          "parameter name leaked: humor": 16,
+          "parameter name leaked: urgency": 30,
+          "parameter name leaked: politeness": 1,
+          "parameter name leaked: tension": 1,
+          "parameter name leaked: sarcasm": 1,
+          "parameter name leaked: controversy": 1
+        }
+      },
+      "literal_name_hits_by_document": {
+        "nostalgia": 88,
+        "urgency": 32,
+        "warmth": 26,
+        "humor": 16,
+        "sentiment": 8,
+        "hedging": 3,
+        "politeness": 1,
+        "tension": 1,
+        "sarcasm": 1,
+        "controversy": 1
+      }
+    },
+    "configA": {
+      "tree_id": "c73f87b07f812ba0",
+      "texts_sha256": "baccdb8cc8b78e87e287ba8009a103db7cc5ddd2d1ad81b622df91b9c1d50b74",
+      "records": 800,
+      "saved_fields": [
+        "attempts",
+        "effort",
+        "fast",
+        "generated_at",
+        "key",
+        "model",
+        "node_id",
+        "persona",
+        "prompt",
+        "provider",
+        "sample_index",
+        "seed_words",
+        "text",
+        "tree_id"
+      ],
+      "dates": {
+        "2026-11-24": 800
+      },
+      "model": {
+        "cursor / grok-4.6": 800
+      },
+      "attempts": {
+        "1": 800
+      },
+      "min_chars": 528,
+      "max_chars": 1291,
+      "min_word_ratio": 0.8064516129032258,
+      "max_word_ratio": 1.3548387096774193,
+      "checker_outcomes": {
+        "no_names": {
+          "passed": 800
+        },
+        "underscored_names": {
+          "passed": 800
+        },
+        "all_registry_names": {
+          "passed": 769,
+          "parameter name leaked: warmth": 5,
+          "parameter name leaked: nostalgia": 13,
+          "parameter name leaked: sentiment": 1,
+          "parameter name leaked: humor": 5,
+          "parameter name leaked: tension": 7
+        }
+      },
+      "literal_name_hits_by_document": {
+        "nostalgia": 13,
+        "tension": 7,
+        "warmth": 5,
+        "humor": 5,
+        "sentiment": 1,
+        "controversy": 1
+      }
+    }
+  }
+}

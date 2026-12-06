@@ -1,0 +1,10 @@
+{
+  "models": [1, 2, 4, 8, 16, 32, 64, 99],
+  "study": "Supplementary evaluation of all eight additional frozen generator states, fixed before producing new scores. No figure selection from this screen.",
+  "depth": 4,
+  "topology": "Check full stored tree against its registry dimensions. For binary trees evaluate all 16 leaves. For ternary trees retain two distinct children of each retained internal node, chosen uniformly without replacement in depth-first order by a dedicated random.Random(477041) generator. Sort chosen indices at each node. Use the same 16-leaf design in all ternary models. Levels in each induced subtree equal their original LCA levels. Report the restricted ternary coverage.",
+  "pairs": "All 120 unique unordered distinct pairs on the 16 designated leaves, plus 16 same-leaf controls using two independent document collections. For levels 0..4 there are 16,8,16,32,64 scheduled tasks. Equal weight to every pair within level.",
+  "sampling": "Frozen stored probabilities, lexical banks and corrected Markov state-0 handling; refresh cumulative probabilities from each stored vector. Fresh 100-document collections. Common base seed 84001, with collection seed 84001*1000+1000000+11*induced_leaf_index+group. The first 80 per collection train and the last 20 test. Fix seeds and labels across all 8 models. Hash each collection and record overlapping exact-document strings within each pair.",
+  "estimator": "Identical to prior frozen checks: pair-specific training character and 800 n-gram lexicon, statistical features, fixed liblinear logistic classifier and held-out test accuracy. Validate the optimized pair against the original evaluator on slot pair (0,4) in each state. No AE requested.",
+  "summary": "Report level means from held-out correct counts, strict increases separately 0..4 and 1..4, and level3-level2 change. All eight results retained. No seed substitution or tuning."
+}

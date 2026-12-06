@@ -1,0 +1,12 @@
+{
+  "corpus": "dbpedia",
+  "seed": 91403,
+  "profile_root_sha256": "ae865e953e6f1d8328938a5d0f7024ce15ee7935e4dd3dcc0283e5d0877b0e01",
+  "leaves_with_verified_rates": 213,
+  "n_tasks": 32,
+  "n_collections": 60,
+  "n_documents": 6000,
+  "elapsed_seconds": 57.72,
+  "exact_native_feature_and_score_check": true,
+  "warnings": {}
+}

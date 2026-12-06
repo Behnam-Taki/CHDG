@@ -1,0 +1,142 @@
+pair_id,n,accepted,wrong,auto_wrong,parent,random_expected,method
+scihtc_depth4_h1_000,31,28,9,6,"[""Computing methodologies"",""Machine learning"",""Machine learning approaches""]",8.129032258064516,source42
+scihtc_depth4_h1_005,37,34,6,3,"[""Computing methodologies"",""Computer graphics"",""Image manipulation""]",5.513513513513513,source42
+scihtc_depth4_h1_007,269,231,58,42,"[""Software and its engineering"",""Software organization and properties"",""Software system structures""]",49.806691449814124,source42
+scihtc_depth4_h1_008,113,95,38,29,"[""Computing methodologies"",""Artificial intelligence"",""Computer vision""]",31.946902654867255,source42
+scihtc_depth4_h1_010,61,53,12,8,"[""Human-centered computing"",""Human computer interaction (HCI)"",""Interaction devices""]",10.426229508196721,source42
+scihtc_depth4_h1_012,99,74,41,28,"[""Computing methodologies"",""Modeling and simulation"",""Model development and analysis""]",30.646464646464647,source42
+scihtc_depth4_h1_013,65,52,20,17,"[""Computing methodologies"",""Artificial intelligence"",""Distributed artificial intelligence""]",16.0,source42
+scihtc_depth4_h1_014,27,24,3,2,"[""Information systems"",""Information systems applications"",""Decision support systems""]",2.6666666666666665,source42
+scihtc_depth4_h1_016,15,13,4,4,"[""Information systems"",""Information storage systems"",""Storage architectures""]",3.466666666666667,source42
+scihtc_depth4_h1_020,18,16,1,0,"[""Software and its engineering"",""Software organization and properties"",""Extra-functional properties""]",0.8888888888888888,source42
+scihtc_depth4_h1_022,29,24,5,2,"[""Applied computing"",""Document management and text processing"",""Document preparation""]",4.137931034482759,source42
+scihtc_depth4_h1_023,82,67,20,13,"[""Information systems"",""Data management systems"",""Database management system engines""]",16.341463414634145,source42
+scihtc_depth4_h1_024,57,52,10,7,"[""Software and its engineering"",""Software notations and tools"",""Development frameworks and environments""]",9.12280701754386,source42
+scihtc_depth4_h1_026,42,36,9,5,"[""Software and its engineering"",""Software creation and management"",""Software post-development issues""]",7.714285714285714,source42
+scihtc_depth4_h1_027,48,40,9,5,"[""Computing methodologies"",""Machine learning"",""Learning paradigms""]",7.5,source42
+scihtc_depth4_h1_029,39,37,4,3,"[""Applied computing"",""Computers in other domains"",""Personal computers and PC applications""]",3.7948717948717947,source42
+scihtc_depth4_h1_030,67,53,20,16,"[""Software and its engineering"",""Software organization and properties"",""Software functional properties""]",15.82089552238806,source42
+scihtc_depth4_h1_031,26,23,1,0,"[""Information systems"",""Data management systems"",""Data structures""]",0.8846153846153846,source42
+scihtc_depth4_h1_035,87,77,32,25,"[""Human-centered computing"",""Interaction design"",""Interaction design process and methods""]",28.32183908045977,source42
+scihtc_depth4_h1_037,12,11,1,0,"[""Applied computing"",""Document management and text processing"",""Document capture""]",0.9166666666666666,source42
+scihtc_depth4_h1_038,27,27,7,7,"[""Social and professional topics"",""Professional topics"",""Management of computing and information systems""]",7.0,source42
+scihtc_depth4_h1_044,31,30,2,2,"[""Software and its engineering"",""Software creation and management"",""Software development techniques""]",1.935483870967742,source42
+scihtc_depth4_h1_046,15,13,2,1,"[""Computer systems organization"",""Architectures"",""Other architectures""]",1.7333333333333334,source42
+scihtc_depth4_h1_047,43,35,10,6,"[""Hardware"",""Electronic design automation"",""Physical design (EDA)""]",8.13953488372093,source42
+scihtc_depth4_h1_048,33,29,10,7,"[""Software and its engineering"",""Software notations and tools"",""Compilers""]",8.787878787878787,source42
+scihtc_depth4_h1_052,57,52,6,3,"[""Human-centered computing"",""Human computer interaction (HCI)"",""Interaction paradigms""]",5.473684210526316,source42
+scihtc_depth4_h1_053,24,22,3,2,"[""Computer systems organization"",""Embedded and cyber-physical systems"",""Robotics""]",2.75,source42
+scihtc_depth4_h1_055,160,137,31,25,"[""Human-centered computing"",""Human computer interaction (HCI)"",""Interaction paradigms""]",26.54375,source42
+scihtc_depth4_h1_056,154,133,36,28,"[""Social and professional topics"",""Professional topics"",""Management of computing and information systems""]",31.09090909090909,source42
+scihtc_depth4_h1_057,152,122,56,39,"[""Computing methodologies"",""Artificial intelligence"",""Computer vision""]",44.94736842105263,source42
+scihtc_depth4_h1_061,24,20,14,10,"[""Computing methodologies"",""Computer graphics"",""Shape modeling""]",11.666666666666666,source42
+scihtc_depth4_h1_062,36,32,8,6,"[""Software and its engineering"",""Software notations and tools"",""Context specific languages""]",7.111111111111111,source42
+scihtc_depth4_h1_063,109,105,9,7,"[""Computing methodologies"",""Computer graphics"",""Graphics systems and interfaces""]",8.669724770642201,source42
+scihtc_depth4_h1_065,48,40,17,13,"[""Information systems"",""Information retrieval"",""Retrieval tasks and goals""]",14.166666666666666,source42
+scihtc_depth4_h1_068,26,23,3,2,"[""Computing methodologies"",""Machine learning"",""Machine learning approaches""]",2.6538461538461537,source42
+scihtc_depth4_h1_069,447,349,179,129,"[""Software and its engineering"",""Software notations and tools"",""General programming languages""]",139.75615212527964,source42
+scihtc_depth4_h1_072,17,15,6,5,"[""Theory of computation"",""Theory and algorithms for application domains"",""Database theory""]",5.294117647058823,source42
+scihtc_depth4_h1_077,37,36,7,6,"[""Computer systems organization"",""Architectures"",""Parallel architectures""]",6.8108108108108105,source42
+scihtc_depth4_h1_083,351,302,57,35,"[""Social and professional topics"",""Professional topics"",""Computing education""]",49.042735042735046,source42
+scihtc_depth4_h1_085,40,40,5,5,"[""Theory of computation"",""Semantics and reasoning"",""Program reasoning""]",5.0,source42
+scihtc_depth4_h1_086,16,15,2,1,"[""Social and professional topics"",""Professional topics"",""Computing profession""]",1.875,source42
+scihtc_depth4_h1_090,21,19,2,2,"[""Hardware"",""Integrated circuits"",""Logic circuits""]",1.8095238095238095,source42
+scihtc_depth4_h1_091,16,16,0,0,"[""Software and its engineering"",""Software organization and properties"",""Extra-functional properties""]",0.0,source42
+scihtc_depth4_h1_092,25,23,2,1,"[""Information systems"",""Information systems applications"",""Multimedia information systems""]",1.84,source42
+scihtc_depth4_h1_093,28,25,12,11,"[""Information systems"",""Information retrieval"",""Search engine architectures and scalability""]",10.714285714285714,source42
+scihtc_depth4_h1_095,123,94,41,27,"[""Software and its engineering"",""Software creation and management"",""Designing software""]",31.333333333333332,source42
+scihtc_depth4_h1_096,42,36,7,5,"[""Software and its engineering"",""Software creation and management"",""Software verification and validation""]",6.0,source42
+scihtc_depth4_h1_000,31,24,9,3,"[""Computing methodologies"",""Machine learning"",""Machine learning approaches""]",6.967741935483871,target_dev
+scihtc_depth4_h1_005,37,34,6,3,"[""Computing methodologies"",""Computer graphics"",""Image manipulation""]",5.513513513513513,target_dev
+scihtc_depth4_h1_007,269,205,58,32,"[""Software and its engineering"",""Software organization and properties"",""Software system structures""]",44.20074349442379,target_dev
+scihtc_depth4_h1_008,113,78,38,25,"[""Computing methodologies"",""Artificial intelligence"",""Computer vision""]",26.23008849557522,target_dev
+scihtc_depth4_h1_010,61,47,12,5,"[""Human-centered computing"",""Human computer interaction (HCI)"",""Interaction devices""]",9.245901639344263,target_dev
+scihtc_depth4_h1_012,99,58,41,17,"[""Computing methodologies"",""Modeling and simulation"",""Model development and analysis""]",24.02020202020202,target_dev
+scihtc_depth4_h1_013,65,48,20,16,"[""Computing methodologies"",""Artificial intelligence"",""Distributed artificial intelligence""]",14.76923076923077,target_dev
+scihtc_depth4_h1_014,27,23,3,2,"[""Information systems"",""Information systems applications"",""Decision support systems""]",2.5555555555555554,target_dev
+scihtc_depth4_h1_016,15,11,4,3,"[""Information systems"",""Information storage systems"",""Storage architectures""]",2.933333333333333,target_dev
+scihtc_depth4_h1_020,18,16,1,0,"[""Software and its engineering"",""Software organization and properties"",""Extra-functional properties""]",0.8888888888888888,target_dev
+scihtc_depth4_h1_022,29,22,5,2,"[""Applied computing"",""Document management and text processing"",""Document preparation""]",3.793103448275862,target_dev
+scihtc_depth4_h1_023,82,59,20,10,"[""Information systems"",""Data management systems"",""Database management system engines""]",14.390243902439025,target_dev
+scihtc_depth4_h1_024,57,47,10,6,"[""Software and its engineering"",""Software notations and tools"",""Development frameworks and environments""]",8.24561403508772,target_dev
+scihtc_depth4_h1_026,42,34,9,5,"[""Software and its engineering"",""Software creation and management"",""Software post-development issues""]",7.285714285714286,target_dev
+scihtc_depth4_h1_027,48,38,9,3,"[""Computing methodologies"",""Machine learning"",""Learning paradigms""]",7.125,target_dev
+scihtc_depth4_h1_029,39,35,4,2,"[""Applied computing"",""Computers in other domains"",""Personal computers and PC applications""]",3.58974358974359,target_dev
+scihtc_depth4_h1_030,67,50,20,15,"[""Software and its engineering"",""Software organization and properties"",""Software functional properties""]",14.925373134328359,target_dev
+scihtc_depth4_h1_031,26,20,1,0,"[""Information systems"",""Data management systems"",""Data structures""]",0.7692307692307693,target_dev
+scihtc_depth4_h1_035,87,70,32,22,"[""Human-centered computing"",""Interaction design"",""Interaction design process and methods""]",25.74712643678161,target_dev
+scihtc_depth4_h1_037,12,11,1,0,"[""Applied computing"",""Document management and text processing"",""Document capture""]",0.9166666666666666,target_dev
+scihtc_depth4_h1_038,27,27,7,7,"[""Social and professional topics"",""Professional topics"",""Management of computing and information systems""]",7.0,target_dev
+scihtc_depth4_h1_044,31,28,2,1,"[""Software and its engineering"",""Software creation and management"",""Software development techniques""]",1.8064516129032258,target_dev
+scihtc_depth4_h1_046,15,12,2,1,"[""Computer systems organization"",""Architectures"",""Other architectures""]",1.6,target_dev
+scihtc_depth4_h1_047,43,34,10,6,"[""Hardware"",""Electronic design automation"",""Physical design (EDA)""]",7.906976744186046,target_dev
+scihtc_depth4_h1_048,33,27,10,7,"[""Software and its engineering"",""Software notations and tools"",""Compilers""]",8.181818181818182,target_dev
+scihtc_depth4_h1_052,57,49,6,3,"[""Human-centered computing"",""Human computer interaction (HCI)"",""Interaction paradigms""]",5.157894736842105,target_dev
+scihtc_depth4_h1_053,24,18,3,2,"[""Computer systems organization"",""Embedded and cyber-physical systems"",""Robotics""]",2.25,target_dev
+scihtc_depth4_h1_055,160,124,31,20,"[""Human-centered computing"",""Human computer interaction (HCI)"",""Interaction paradigms""]",24.025,target_dev
+scihtc_depth4_h1_056,154,119,36,25,"[""Social and professional topics"",""Professional topics"",""Management of computing and information systems""]",27.818181818181817,target_dev
+scihtc_depth4_h1_057,152,97,56,31,"[""Computing methodologies"",""Artificial intelligence"",""Computer vision""]",35.73684210526316,target_dev
+scihtc_depth4_h1_061,24,17,14,9,"[""Computing methodologies"",""Computer graphics"",""Shape modeling""]",9.916666666666666,target_dev
+scihtc_depth4_h1_062,36,31,8,6,"[""Software and its engineering"",""Software notations and tools"",""Context specific languages""]",6.888888888888889,target_dev
+scihtc_depth4_h1_063,109,102,9,5,"[""Computing methodologies"",""Computer graphics"",""Graphics systems and interfaces""]",8.422018348623853,target_dev
+scihtc_depth4_h1_065,48,34,17,12,"[""Information systems"",""Information retrieval"",""Retrieval tasks and goals""]",12.041666666666666,target_dev
+scihtc_depth4_h1_068,26,21,3,2,"[""Computing methodologies"",""Machine learning"",""Machine learning approaches""]",2.423076923076923,target_dev
+scihtc_depth4_h1_069,447,276,179,103,"[""Software and its engineering"",""Software notations and tools"",""General programming languages""]",110.52348993288591,target_dev
+scihtc_depth4_h1_072,17,13,6,5,"[""Theory of computation"",""Theory and algorithms for application domains"",""Database theory""]",4.588235294117647,target_dev
+scihtc_depth4_h1_077,37,34,7,5,"[""Computer systems organization"",""Architectures"",""Parallel architectures""]",6.4324324324324325,target_dev
+scihtc_depth4_h1_083,351,276,57,32,"[""Social and professional topics"",""Professional topics"",""Computing education""]",44.82051282051282,target_dev
+scihtc_depth4_h1_085,40,39,5,5,"[""Theory of computation"",""Semantics and reasoning"",""Program reasoning""]",4.875,target_dev
+scihtc_depth4_h1_086,16,15,2,1,"[""Social and professional topics"",""Professional topics"",""Computing profession""]",1.875,target_dev
+scihtc_depth4_h1_090,21,18,2,2,"[""Hardware"",""Integrated circuits"",""Logic circuits""]",1.7142857142857142,target_dev
+scihtc_depth4_h1_091,16,14,0,0,"[""Software and its engineering"",""Software organization and properties"",""Extra-functional properties""]",0.0,target_dev
+scihtc_depth4_h1_092,25,23,2,1,"[""Information systems"",""Information systems applications"",""Multimedia information systems""]",1.84,target_dev
+scihtc_depth4_h1_093,28,22,12,8,"[""Information systems"",""Information retrieval"",""Search engine architectures and scalability""]",9.428571428571429,target_dev
+scihtc_depth4_h1_095,123,81,41,21,"[""Software and its engineering"",""Software creation and management"",""Designing software""]",27.0,target_dev
+scihtc_depth4_h1_096,42,35,7,5,"[""Software and its engineering"",""Software creation and management"",""Software verification and validation""]",5.833333333333333,target_dev
+scihtc_depth4_h1_000,31,24,9,3,"[""Computing methodologies"",""Machine learning"",""Machine learning approaches""]",6.967741935483871,test_budget_oracle
+scihtc_depth4_h1_005,37,34,6,3,"[""Computing methodologies"",""Computer graphics"",""Image manipulation""]",5.513513513513513,test_budget_oracle
+scihtc_depth4_h1_007,269,204,58,31,"[""Software and its engineering"",""Software organization and properties"",""Software system structures""]",43.985130111524164,test_budget_oracle
+scihtc_depth4_h1_008,113,78,38,25,"[""Computing methodologies"",""Artificial intelligence"",""Computer vision""]",26.23008849557522,test_budget_oracle
+scihtc_depth4_h1_010,61,46,12,4,"[""Human-centered computing"",""Human computer interaction (HCI)"",""Interaction devices""]",9.049180327868852,test_budget_oracle
+scihtc_depth4_h1_012,99,57,41,16,"[""Computing methodologies"",""Modeling and simulation"",""Model development and analysis""]",23.606060606060606,test_budget_oracle
+scihtc_depth4_h1_013,65,47,20,15,"[""Computing methodologies"",""Artificial intelligence"",""Distributed artificial intelligence""]",14.461538461538462,test_budget_oracle
+scihtc_depth4_h1_014,27,23,3,2,"[""Information systems"",""Information systems applications"",""Decision support systems""]",2.5555555555555554,test_budget_oracle
+scihtc_depth4_h1_016,15,11,4,3,"[""Information systems"",""Information storage systems"",""Storage architectures""]",2.933333333333333,test_budget_oracle
+scihtc_depth4_h1_020,18,16,1,0,"[""Software and its engineering"",""Software organization and properties"",""Extra-functional properties""]",0.8888888888888888,test_budget_oracle
+scihtc_depth4_h1_022,29,22,5,2,"[""Applied computing"",""Document management and text processing"",""Document preparation""]",3.793103448275862,test_budget_oracle
+scihtc_depth4_h1_023,82,58,20,10,"[""Information systems"",""Data management systems"",""Database management system engines""]",14.146341463414634,test_budget_oracle
+scihtc_depth4_h1_024,57,47,10,6,"[""Software and its engineering"",""Software notations and tools"",""Development frameworks and environments""]",8.24561403508772,test_budget_oracle
+scihtc_depth4_h1_026,42,34,9,5,"[""Software and its engineering"",""Software creation and management"",""Software post-development issues""]",7.285714285714286,test_budget_oracle
+scihtc_depth4_h1_027,48,38,9,3,"[""Computing methodologies"",""Machine learning"",""Learning paradigms""]",7.125,test_budget_oracle
+scihtc_depth4_h1_029,39,35,4,2,"[""Applied computing"",""Computers in other domains"",""Personal computers and PC applications""]",3.58974358974359,test_budget_oracle
+scihtc_depth4_h1_030,67,50,20,15,"[""Software and its engineering"",""Software organization and properties"",""Software functional properties""]",14.925373134328359,test_budget_oracle
+scihtc_depth4_h1_031,26,20,1,0,"[""Information systems"",""Data management systems"",""Data structures""]",0.7692307692307693,test_budget_oracle
+scihtc_depth4_h1_035,87,70,32,22,"[""Human-centered computing"",""Interaction design"",""Interaction design process and methods""]",25.74712643678161,test_budget_oracle
+scihtc_depth4_h1_037,12,11,1,0,"[""Applied computing"",""Document management and text processing"",""Document capture""]",0.9166666666666666,test_budget_oracle
+scihtc_depth4_h1_038,27,27,7,7,"[""Social and professional topics"",""Professional topics"",""Management of computing and information systems""]",7.0,test_budget_oracle
+scihtc_depth4_h1_044,31,28,2,1,"[""Software and its engineering"",""Software creation and management"",""Software development techniques""]",1.8064516129032258,test_budget_oracle
+scihtc_depth4_h1_046,15,12,2,1,"[""Computer systems organization"",""Architectures"",""Other architectures""]",1.6,test_budget_oracle
+scihtc_depth4_h1_047,43,34,10,6,"[""Hardware"",""Electronic design automation"",""Physical design (EDA)""]",7.906976744186046,test_budget_oracle
+scihtc_depth4_h1_048,33,27,10,7,"[""Software and its engineering"",""Software notations and tools"",""Compilers""]",8.181818181818182,test_budget_oracle
+scihtc_depth4_h1_052,57,49,6,3,"[""Human-centered computing"",""Human computer interaction (HCI)"",""Interaction paradigms""]",5.157894736842105,test_budget_oracle
+scihtc_depth4_h1_053,24,18,3,2,"[""Computer systems organization"",""Embedded and cyber-physical systems"",""Robotics""]",2.25,test_budget_oracle
+scihtc_depth4_h1_055,160,123,31,20,"[""Human-centered computing"",""Human computer interaction (HCI)"",""Interaction paradigms""]",23.83125,test_budget_oracle
+scihtc_depth4_h1_056,154,119,36,25,"[""Social and professional topics"",""Professional topics"",""Management of computing and information systems""]",27.818181818181817,test_budget_oracle
+scihtc_depth4_h1_057,152,94,56,30,"[""Computing methodologies"",""Artificial intelligence"",""Computer vision""]",34.63157894736842,test_budget_oracle
+scihtc_depth4_h1_061,24,16,14,8,"[""Computing methodologies"",""Computer graphics"",""Shape modeling""]",9.333333333333334,test_budget_oracle
+scihtc_depth4_h1_062,36,31,8,6,"[""Software and its engineering"",""Software notations and tools"",""Context specific languages""]",6.888888888888889,test_budget_oracle
+scihtc_depth4_h1_063,109,102,9,5,"[""Computing methodologies"",""Computer graphics"",""Graphics systems and interfaces""]",8.422018348623853,test_budget_oracle
+scihtc_depth4_h1_065,48,33,17,12,"[""Information systems"",""Information retrieval"",""Retrieval tasks and goals""]",11.6875,test_budget_oracle
+scihtc_depth4_h1_068,26,21,3,2,"[""Computing methodologies"",""Machine learning"",""Machine learning approaches""]",2.423076923076923,test_budget_oracle
+scihtc_depth4_h1_069,447,271,179,100,"[""Software and its engineering"",""Software notations and tools"",""General programming languages""]",108.52125279642058,test_budget_oracle
+scihtc_depth4_h1_072,17,11,6,3,"[""Theory of computation"",""Theory and algorithms for application domains"",""Database theory""]",3.8823529411764706,test_budget_oracle
+scihtc_depth4_h1_077,37,34,7,5,"[""Computer systems organization"",""Architectures"",""Parallel architectures""]",6.4324324324324325,test_budget_oracle
+scihtc_depth4_h1_083,351,273,57,31,"[""Social and professional topics"",""Professional topics"",""Computing education""]",44.333333333333336,test_budget_oracle
+scihtc_depth4_h1_085,40,38,5,4,"[""Theory of computation"",""Semantics and reasoning"",""Program reasoning""]",4.75,test_budget_oracle
+scihtc_depth4_h1_086,16,15,2,1,"[""Social and professional topics"",""Professional topics"",""Computing profession""]",1.875,test_budget_oracle
+scihtc_depth4_h1_090,21,18,2,2,"[""Hardware"",""Integrated circuits"",""Logic circuits""]",1.7142857142857142,test_budget_oracle
+scihtc_depth4_h1_091,16,14,0,0,"[""Software and its engineering"",""Software organization and properties"",""Extra-functional properties""]",0.0,test_budget_oracle
+scihtc_depth4_h1_092,25,23,2,1,"[""Information systems"",""Information systems applications"",""Multimedia information systems""]",1.84,test_budget_oracle
+scihtc_depth4_h1_093,28,22,12,8,"[""Information systems"",""Information retrieval"",""Search engine architectures and scalability""]",9.428571428571429,test_budget_oracle
+scihtc_depth4_h1_095,123,81,41,21,"[""Software and its engineering"",""Software creation and management"",""Designing software""]",27.0,test_budget_oracle
+scihtc_depth4_h1_096,42,35,7,5,"[""Software and its engineering"",""Software creation and management"",""Software verification and validation""]",5.833333333333333,test_budget_oracle

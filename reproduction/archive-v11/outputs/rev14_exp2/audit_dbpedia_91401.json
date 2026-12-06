@@ -1,0 +1,25 @@
+{
+  "corpus": "dbpedia",
+  "seed": 91401,
+  "root_sha256": "4631b8bf04f37773e53bc7d9f80cf9f73cc968754583f4dfa51a1b8a61041e59",
+  "depth": 3,
+  "leaves": 213,
+  "edges": 290,
+  "internal_nodes": 78,
+  "unary_nodes": 33,
+  "min_fanout": 1,
+  "max_fanout": 29,
+  "distinct_pairs": 22578,
+  "max_count_direct_residual_7_checks": 1.2567724638756772e-13,
+  "max_poisson_edge_kl_residual": 0.0013148972592520458,
+  "counts_by_level": {
+    "1": 9,
+    "2": 68,
+    "3": 213
+  },
+  "categorical_updates": 2320,
+  "categorical_routes": {
+    "legacy_newton": 2318,
+    "fallback_logtilt": 2
+  }
+}

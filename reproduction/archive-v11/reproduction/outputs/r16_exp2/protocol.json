@@ -1,0 +1,17 @@
+{
+  "analysis": "Held-out classification of generated symbolic documents on corpus path-prefix trees",
+  "tree_seeds": [91401, 91402, 91403],
+  "corpus_order": ["amazon", "dbpedia", "wos", "scihtc"],
+  "initial_scale": 2,
+  "decay": 4,
+  "pairs_per_level": 8,
+  "control_leaves": 8,
+  "level_definition": "For equal-depth paths, depth of leaf minus depth of their lowest common ancestor; same-leaf control is level 0.",
+  "pair_design": "On all retained paths, sample eight distinct unordered pairs without replacement separately at each available positive level and eight distinct control leaves. Python random.Random(17000+10*corpus_index+level).sample draws from lexicographically ordered class-ID pairs. Lists are fixed before scoring and shared by all three tree seeds.",
+  "generator": "Same corrected generator and model parameters as the reference topology transfer experiment. All retained path prefixes recreated in breadth-first order; lexical-order children, full node-by-node leaf rates and derivation names checked against archived outputs. Four POS labels, two lexical banks.",
+  "collections": "100 documents for each selected leaf's main collection and an independent 100 for each same-leaf control. First 80 train, last 20 test. A given leaf retains its assignment across pairwise fits.",
+  "collection_seed": "100000000+1000000*(tree_seed-91401)+100000*corpus_index+11*class_id+group; seed Python and NumPy independently for every collection.",
+  "classifier": "Experiment 1 training-only character frequencies, relative character n-grams of lengths 2 through 4 (800 selected), document statistics, logistic regression (liblinear, C=1, max_iter=1000, random_state=42). One test balance of 20 per class per task. Numerical equivalence to native training/test features and scores checked on one distinct pair per tree.",
+  "weighting": "Average eight tasks within each tree and level, then average the three tree means. Report all selected tasks, seeds and levels without post-hoc model selection.",
+  "separate_count_observer": "The prior exhaustive analytic profiles use only paragraph/sentence counts and a population decision rule; they are supplementary."
+}

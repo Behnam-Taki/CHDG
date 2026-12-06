@@ -1,0 +1,1994 @@
+{
+  "n_texts": 800,
+  "tree_ids": {
+    "73756e66c6783006": 800
+  },
+  "settings": {
+    "MIN_TEXT_CHARS": 30,
+    "MAX_TEXT_CHARS": 12000,
+    "MIN_LENGTH_RATIO": 0.4,
+    "MAX_LENGTH_RATIO": 2,
+    "REJECT_META_PREAMBLE": 1,
+    "REJECT_AGENT_NARRATION": 1,
+    "REJECT_PARAMETER_LEAK": 1
+  },
+  "source_sha256": "04aec6684c04a3f4ee094ea877ca8e68bf44d0ae2f6bf1c3d3a9e50756e0bb03",
+  "leak_list_provenance": "The caller that constructs leak_names is not supplied; flag is recorded but exact list cannot be established. Core checks and two explicitly labelled leak-list sensitivities below.",
+  "core_no_leak_list": {
+    "leak_name_count": 0,
+    "passed": 800,
+    "rejected": 0,
+    "reason_counts": {},
+    "by_generation_date": {},
+    "rejects": []
+  },
+  "underscore_parameter_names_only": {
+    "leak_name_count": 42,
+    "passed": 800,
+    "rejected": 0,
+    "reason_counts": {},
+    "by_generation_date": {},
+    "rejects": []
+  },
+  "all_60_parameter_names": {
+    "leak_name_count": 60,
+    "passed": 559,
+    "rejected": 241,
+    "reason_counts": {
+      "parameter name leaked: nostalgia": 125,
+      "parameter name leaked: tension": 61,
+      "parameter name leaked: controversy": 23,
+      "parameter name leaked: warmth": 5,
+      "parameter name leaked: urgency": 10,
+      "parameter name leaked: repetition": 2,
+      "parameter name leaked: sentiment": 8,
+      "parameter name leaked: humor": 2,
+      "parameter name leaked: politeness": 3,
+      "parameter name leaked: sarcasm": 1,
+      "parameter name leaked: formality": 1
+    },
+    "by_generation_date": {
+      "2026-11-11": 41,
+      "2026-11-14": 3,
+      "2026-11-15": 197
+    },
+    "rejects": [
+      {
+        "key": "root.#1.#1.#2.#1#24",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 261,
+        "ratio": 1.1106382978723404
+      },
+      {
+        "key": "root.#1.#1.#2.#1#7",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 262,
+        "ratio": 1.1148936170212767
+      },
+      {
+        "key": "root.#1.#2.#2.#2#35",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 564,
+        "ratio": 1.0742857142857143
+      },
+      {
+        "key": "root.#1.#2.#2.#2#38",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 514,
+        "ratio": 0.979047619047619
+      },
+      {
+        "key": "root.#1.#2.#2.#2#44",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: controversy",
+        "target_words": 525,
+        "observed_words": 504,
+        "ratio": 0.96
+      },
+      {
+        "key": "root.#1.#2.#2.#2#40",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: controversy",
+        "target_words": 525,
+        "observed_words": 637,
+        "ratio": 1.2133333333333334
+      },
+      {
+        "key": "root.#1.#2.#2.#2#46",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 655,
+        "ratio": 1.2476190476190476
+      },
+      {
+        "key": "root.#1.#2.#2.#2#42",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 529,
+        "ratio": 1.0076190476190476
+      },
+      {
+        "key": "root.#1.#2.#2.#2#45",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 584,
+        "ratio": 1.1123809523809525
+      },
+      {
+        "key": "root.#2.#1.#1.#1#4",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: warmth",
+        "target_words": 350,
+        "observed_words": 338,
+        "ratio": 0.9657142857142857
+      },
+      {
+        "key": "root.#1.#2.#2.#2#47",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 552,
+        "ratio": 1.0514285714285714
+      },
+      {
+        "key": "root.#1.#2.#2.#2#49",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 572,
+        "ratio": 1.0895238095238096
+      },
+      {
+        "key": "root.#2.#1.#1.#1#3",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: tension",
+        "target_words": 350,
+        "observed_words": 367,
+        "ratio": 1.0485714285714285
+      },
+      {
+        "key": "root.#2.#1.#1.#1#2",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: urgency",
+        "target_words": 350,
+        "observed_words": 391,
+        "ratio": 1.1171428571428572
+      },
+      {
+        "key": "root.#2.#1.#1.#1#16",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: repetition",
+        "target_words": 350,
+        "observed_words": 397,
+        "ratio": 1.1342857142857143
+      },
+      {
+        "key": "root.#2.#1.#1.#1#6",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: urgency",
+        "target_words": 350,
+        "observed_words": 380,
+        "ratio": 1.0857142857142856
+      },
+      {
+        "key": "root.#2.#1.#1.#1#28",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: urgency",
+        "target_words": 350,
+        "observed_words": 362,
+        "ratio": 1.0342857142857143
+      },
+      {
+        "key": "root.#2.#1.#1.#1#45",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 350,
+        "observed_words": 408,
+        "ratio": 1.1657142857142857
+      },
+      {
+        "key": "root.#2.#1.#1.#1#49",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: tension",
+        "target_words": 350,
+        "observed_words": 389,
+        "ratio": 1.1114285714285714
+      },
+      {
+        "key": "root.#2.#1.#1.#2#6",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: tension",
+        "target_words": 350,
+        "observed_words": 398,
+        "ratio": 1.1371428571428572
+      },
+      {
+        "key": "root.#2.#1.#1.#2#8",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 350,
+        "observed_words": 364,
+        "ratio": 1.04
+      },
+      {
+        "key": "root.#2.#1.#1.#2#19",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: urgency",
+        "target_words": 350,
+        "observed_words": 365,
+        "ratio": 1.042857142857143
+      },
+      {
+        "key": "root.#2.#1.#1.#2#3",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: sentiment",
+        "target_words": 350,
+        "observed_words": 355,
+        "ratio": 1.0142857142857142
+      },
+      {
+        "key": "root.#2.#1.#1.#2#7",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 350,
+        "observed_words": 396,
+        "ratio": 1.1314285714285715
+      },
+      {
+        "key": "root.#2.#1.#1.#2#26",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: urgency",
+        "target_words": 350,
+        "observed_words": 343,
+        "ratio": 0.98
+      },
+      {
+        "key": "root.#2.#1.#1.#2#28",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: tension",
+        "target_words": 350,
+        "observed_words": 373,
+        "ratio": 1.0657142857142856
+      },
+      {
+        "key": "root.#2.#1.#1.#2#21",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: urgency",
+        "target_words": 350,
+        "observed_words": 349,
+        "ratio": 0.9971428571428571
+      },
+      {
+        "key": "root.#2.#1.#1.#2#33",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: sentiment",
+        "target_words": 350,
+        "observed_words": 392,
+        "ratio": 1.12
+      },
+      {
+        "key": "root.#2.#1.#1.#2#30",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: sentiment",
+        "target_words": 350,
+        "observed_words": 339,
+        "ratio": 0.9685714285714285
+      },
+      {
+        "key": "root.#2.#1.#1.#2#36",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: tension",
+        "target_words": 350,
+        "observed_words": 336,
+        "ratio": 0.96
+      },
+      {
+        "key": "root.#2.#1.#1.#2#42",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: tension",
+        "target_words": 350,
+        "observed_words": 398,
+        "ratio": 1.1371428571428572
+      },
+      {
+        "key": "root.#2.#1.#1.#2#40",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: urgency",
+        "target_words": 350,
+        "observed_words": 474,
+        "ratio": 1.3542857142857143
+      },
+      {
+        "key": "root.#2.#1.#1.#2#44",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: controversy",
+        "target_words": 350,
+        "observed_words": 374,
+        "ratio": 1.0685714285714285
+      },
+      {
+        "key": "root.#2.#1.#2.#1#31",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: urgency",
+        "target_words": 350,
+        "observed_words": 340,
+        "ratio": 0.9714285714285714
+      },
+      {
+        "key": "root.#2.#1.#2.#1#37",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: repetition",
+        "target_words": 350,
+        "observed_words": 384,
+        "ratio": 1.0971428571428572
+      },
+      {
+        "key": "root.#2.#1.#2.#1#46",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 350,
+        "observed_words": 413,
+        "ratio": 1.18
+      },
+      {
+        "key": "root.#2.#1.#2.#1#35",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: sentiment",
+        "target_words": 350,
+        "observed_words": 345,
+        "ratio": 0.9857142857142858
+      },
+      {
+        "key": "root.#2.#2.#1.#1#24",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: urgency",
+        "target_words": 175,
+        "observed_words": 205,
+        "ratio": 1.1714285714285715
+      },
+      {
+        "key": "root.#2.#2.#1.#1#28",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: tension",
+        "target_words": 175,
+        "observed_words": 176,
+        "ratio": 1.0057142857142858
+      },
+      {
+        "key": "root.#2.#2.#1.#2#40",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: humor",
+        "target_words": 175,
+        "observed_words": 200,
+        "ratio": 1.1428571428571428
+      },
+      {
+        "key": "root.#2.#2.#2.#1#37",
+        "date": "2026-11-11",
+        "reason": "parameter name leaked: tension",
+        "target_words": 105,
+        "observed_words": 117,
+        "ratio": 1.1142857142857143
+      },
+      {
+        "key": "root.#2.#1.#1.#1#9",
+        "date": "2026-11-14",
+        "reason": "parameter name leaked: urgency",
+        "target_words": 350,
+        "observed_words": 425,
+        "ratio": 1.2142857142857142
+      },
+      {
+        "key": "root.#2.#1.#1.#1#17",
+        "date": "2026-11-14",
+        "reason": "parameter name leaked: tension",
+        "target_words": 350,
+        "observed_words": 358,
+        "ratio": 1.022857142857143
+      },
+      {
+        "key": "root.#2.#1.#1.#1#46",
+        "date": "2026-11-14",
+        "reason": "parameter name leaked: warmth",
+        "target_words": 350,
+        "observed_words": 442,
+        "ratio": 1.262857142857143
+      },
+      {
+        "key": "root.#1.#1.#1.#1#7",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 245,
+        "ratio": 1.0425531914893618
+      },
+      {
+        "key": "root.#1.#1.#1.#1#8",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: controversy",
+        "target_words": 235,
+        "observed_words": 258,
+        "ratio": 1.097872340425532
+      },
+      {
+        "key": "root.#1.#1.#1.#1#3",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 251,
+        "ratio": 1.0680851063829788
+      },
+      {
+        "key": "root.#1.#1.#1.#1#1",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 235,
+        "observed_words": 264,
+        "ratio": 1.123404255319149
+      },
+      {
+        "key": "root.#1.#1.#1.#1#10",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 256,
+        "ratio": 1.0893617021276596
+      },
+      {
+        "key": "root.#1.#1.#1.#1#2",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 239,
+        "ratio": 1.0170212765957447
+      },
+      {
+        "key": "root.#1.#1.#1.#1#6",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 254,
+        "ratio": 1.0808510638297872
+      },
+      {
+        "key": "root.#1.#1.#1.#1#15",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 239,
+        "ratio": 1.0170212765957447
+      },
+      {
+        "key": "root.#1.#1.#1.#1#13",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 281,
+        "ratio": 1.195744680851064
+      },
+      {
+        "key": "root.#1.#1.#1.#1#14",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 256,
+        "ratio": 1.0893617021276596
+      },
+      {
+        "key": "root.#1.#1.#1.#1#16",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 282,
+        "ratio": 1.2
+      },
+      {
+        "key": "root.#1.#1.#1.#1#5",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 247,
+        "ratio": 1.0510638297872341
+      },
+      {
+        "key": "root.#1.#1.#1.#1#11",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 246,
+        "ratio": 1.0468085106382978
+      },
+      {
+        "key": "root.#1.#1.#1.#1#21",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 253,
+        "ratio": 1.0765957446808512
+      },
+      {
+        "key": "root.#1.#1.#1.#1#20",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: warmth",
+        "target_words": 235,
+        "observed_words": 263,
+        "ratio": 1.1191489361702127
+      },
+      {
+        "key": "root.#1.#1.#1.#1#12",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 254,
+        "ratio": 1.0808510638297872
+      },
+      {
+        "key": "root.#1.#1.#1.#1#23",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 250,
+        "ratio": 1.0638297872340425
+      },
+      {
+        "key": "root.#1.#1.#1.#1#29",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 245,
+        "ratio": 1.0425531914893618
+      },
+      {
+        "key": "root.#1.#1.#1.#1#26",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 253,
+        "ratio": 1.0765957446808512
+      },
+      {
+        "key": "root.#1.#1.#1.#1#31",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 275,
+        "ratio": 1.1702127659574468
+      },
+      {
+        "key": "root.#1.#1.#1.#1#37",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 277,
+        "ratio": 1.1787234042553192
+      },
+      {
+        "key": "root.#1.#1.#1.#1#44",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 235,
+        "observed_words": 274,
+        "ratio": 1.1659574468085105
+      },
+      {
+        "key": "root.#1.#1.#1.#1#38",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: humor",
+        "target_words": 235,
+        "observed_words": 257,
+        "ratio": 1.0936170212765957
+      },
+      {
+        "key": "root.#1.#1.#1.#1#47",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 235,
+        "observed_words": 249,
+        "ratio": 1.0595744680851065
+      },
+      {
+        "key": "root.#1.#1.#1.#1#50",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 243,
+        "ratio": 1.0340425531914894
+      },
+      {
+        "key": "root.#1.#1.#1.#1#43",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 250,
+        "ratio": 1.0638297872340425
+      },
+      {
+        "key": "root.#1.#1.#1.#2#1",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 286,
+        "ratio": 1.2170212765957447
+      },
+      {
+        "key": "root.#1.#1.#1.#1#46",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 271,
+        "ratio": 1.1531914893617021
+      },
+      {
+        "key": "root.#1.#1.#1.#2#10",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 240,
+        "ratio": 1.0212765957446808
+      },
+      {
+        "key": "root.#1.#1.#1.#2#7",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 247,
+        "ratio": 1.0510638297872341
+      },
+      {
+        "key": "root.#1.#1.#1.#2#4",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 253,
+        "ratio": 1.0765957446808512
+      },
+      {
+        "key": "root.#1.#1.#1.#2#13",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 265,
+        "ratio": 1.127659574468085
+      },
+      {
+        "key": "root.#1.#1.#1.#2#15",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 249,
+        "ratio": 1.0595744680851065
+      },
+      {
+        "key": "root.#1.#1.#1.#2#23",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 284,
+        "ratio": 1.2085106382978723
+      },
+      {
+        "key": "root.#1.#1.#1.#2#21",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 264,
+        "ratio": 1.123404255319149
+      },
+      {
+        "key": "root.#1.#1.#1.#2#16",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 245,
+        "ratio": 1.0425531914893618
+      },
+      {
+        "key": "root.#1.#1.#1.#2#26",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 257,
+        "ratio": 1.0936170212765957
+      },
+      {
+        "key": "root.#1.#1.#1.#2#27",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 270,
+        "ratio": 1.148936170212766
+      },
+      {
+        "key": "root.#1.#1.#1.#2#31",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 284,
+        "ratio": 1.2085106382978723
+      },
+      {
+        "key": "root.#1.#1.#1.#2#25",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 272,
+        "ratio": 1.1574468085106382
+      },
+      {
+        "key": "root.#1.#1.#1.#2#35",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 235,
+        "observed_words": 250,
+        "ratio": 1.0638297872340425
+      },
+      {
+        "key": "root.#1.#1.#1.#2#32",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 296,
+        "ratio": 1.2595744680851064
+      },
+      {
+        "key": "root.#1.#1.#1.#2#36",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 249,
+        "ratio": 1.0595744680851065
+      },
+      {
+        "key": "root.#1.#1.#1.#2#34",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 277,
+        "ratio": 1.1787234042553192
+      },
+      {
+        "key": "root.#1.#1.#1.#2#37",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 235,
+        "observed_words": 264,
+        "ratio": 1.123404255319149
+      },
+      {
+        "key": "root.#1.#1.#1.#2#41",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 255,
+        "ratio": 1.0851063829787233
+      },
+      {
+        "key": "root.#1.#1.#1.#2#43",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 278,
+        "ratio": 1.1829787234042553
+      },
+      {
+        "key": "root.#1.#1.#1.#2#42",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: politeness",
+        "target_words": 235,
+        "observed_words": 256,
+        "ratio": 1.0893617021276596
+      },
+      {
+        "key": "root.#1.#1.#1.#2#40",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 235,
+        "observed_words": 271,
+        "ratio": 1.1531914893617021
+      },
+      {
+        "key": "root.#1.#1.#1.#2#39",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 247,
+        "ratio": 1.0510638297872341
+      },
+      {
+        "key": "root.#1.#1.#1.#2#44",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: politeness",
+        "target_words": 235,
+        "observed_words": 262,
+        "ratio": 1.1148936170212767
+      },
+      {
+        "key": "root.#1.#1.#1.#2#49",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 247,
+        "ratio": 1.0510638297872341
+      },
+      {
+        "key": "root.#1.#1.#1.#2#50",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 260,
+        "ratio": 1.1063829787234043
+      },
+      {
+        "key": "root.#1.#1.#1.#2#47",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 248,
+        "ratio": 1.0553191489361702
+      },
+      {
+        "key": "root.#1.#1.#2.#1#1",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 292,
+        "ratio": 1.2425531914893617
+      },
+      {
+        "key": "root.#1.#1.#2.#1#4",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 268,
+        "ratio": 1.1404255319148937
+      },
+      {
+        "key": "root.#1.#1.#2.#1#3",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 273,
+        "ratio": 1.1617021276595745
+      },
+      {
+        "key": "root.#1.#1.#2.#1#9",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 262,
+        "ratio": 1.1148936170212767
+      },
+      {
+        "key": "root.#1.#1.#2.#1#13",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 255,
+        "ratio": 1.0851063829787233
+      },
+      {
+        "key": "root.#1.#1.#2.#1#18",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 260,
+        "ratio": 1.1063829787234043
+      },
+      {
+        "key": "root.#1.#1.#2.#1#17",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 274,
+        "ratio": 1.1659574468085105
+      },
+      {
+        "key": "root.#1.#1.#2.#1#15",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 284,
+        "ratio": 1.2085106382978723
+      },
+      {
+        "key": "root.#1.#1.#2.#1#10",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 256,
+        "ratio": 1.0893617021276596
+      },
+      {
+        "key": "root.#1.#1.#2.#1#14",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 249,
+        "ratio": 1.0595744680851065
+      },
+      {
+        "key": "root.#1.#1.#2.#1#23",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 271,
+        "ratio": 1.1531914893617021
+      },
+      {
+        "key": "root.#1.#1.#2.#1#20",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 244,
+        "ratio": 1.0382978723404255
+      },
+      {
+        "key": "root.#1.#1.#2.#1#29",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 234,
+        "ratio": 0.9957446808510638
+      },
+      {
+        "key": "root.#1.#1.#2.#1#33",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 255,
+        "ratio": 1.0851063829787233
+      },
+      {
+        "key": "root.#1.#1.#2.#1#31",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 266,
+        "ratio": 1.1319148936170214
+      },
+      {
+        "key": "root.#1.#1.#2.#1#28",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 235,
+        "observed_words": 256,
+        "ratio": 1.0893617021276596
+      },
+      {
+        "key": "root.#1.#1.#2.#1#39",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 277,
+        "ratio": 1.1787234042553192
+      },
+      {
+        "key": "root.#1.#1.#2.#1#42",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 235,
+        "observed_words": 274,
+        "ratio": 1.1659574468085105
+      },
+      {
+        "key": "root.#1.#1.#2.#1#41",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 281,
+        "ratio": 1.195744680851064
+      },
+      {
+        "key": "root.#1.#1.#2.#1#19",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 264,
+        "ratio": 1.123404255319149
+      },
+      {
+        "key": "root.#1.#1.#2.#1#44",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 266,
+        "ratio": 1.1319148936170214
+      },
+      {
+        "key": "root.#1.#1.#2.#1#49",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 272,
+        "ratio": 1.1574468085106382
+      },
+      {
+        "key": "root.#1.#1.#2.#1#50",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 275,
+        "ratio": 1.1702127659574468
+      },
+      {
+        "key": "root.#1.#1.#2.#2#6",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 329,
+        "ratio": 1.4
+      },
+      {
+        "key": "root.#1.#1.#2.#2#7",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 246,
+        "ratio": 1.0468085106382978
+      },
+      {
+        "key": "root.#1.#1.#2.#1#48",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 235,
+        "observed_words": 292,
+        "ratio": 1.2425531914893617
+      },
+      {
+        "key": "root.#1.#1.#2.#2#10",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 292,
+        "ratio": 1.2425531914893617
+      },
+      {
+        "key": "root.#1.#1.#2.#2#16",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 245,
+        "ratio": 1.0425531914893618
+      },
+      {
+        "key": "root.#1.#1.#2.#2#21",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 228,
+        "ratio": 0.9702127659574468
+      },
+      {
+        "key": "root.#1.#1.#2.#2#20",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 262,
+        "ratio": 1.1148936170212767
+      },
+      {
+        "key": "root.#1.#1.#2.#2#22",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 321,
+        "ratio": 1.3659574468085107
+      },
+      {
+        "key": "root.#1.#1.#2.#2#17",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 235,
+        "observed_words": 267,
+        "ratio": 1.1361702127659574
+      },
+      {
+        "key": "root.#1.#1.#2.#2#23",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 271,
+        "ratio": 1.1531914893617021
+      },
+      {
+        "key": "root.#1.#1.#2.#2#24",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: controversy",
+        "target_words": 235,
+        "observed_words": 323,
+        "ratio": 1.374468085106383
+      },
+      {
+        "key": "root.#1.#1.#2.#2#28",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 280,
+        "ratio": 1.1914893617021276
+      },
+      {
+        "key": "root.#1.#1.#2.#2#27",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 266,
+        "ratio": 1.1319148936170214
+      },
+      {
+        "key": "root.#1.#1.#2.#2#32",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 255,
+        "ratio": 1.0851063829787233
+      },
+      {
+        "key": "root.#1.#1.#2.#2#29",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: warmth",
+        "target_words": 235,
+        "observed_words": 241,
+        "ratio": 1.025531914893617
+      },
+      {
+        "key": "root.#1.#1.#2.#2#30",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 288,
+        "ratio": 1.225531914893617
+      },
+      {
+        "key": "root.#1.#1.#2.#2#39",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 250,
+        "ratio": 1.0638297872340425
+      },
+      {
+        "key": "root.#1.#1.#2.#2#50",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 313,
+        "ratio": 1.3319148936170213
+      },
+      {
+        "key": "root.#1.#1.#2.#2#48",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: warmth",
+        "target_words": 235,
+        "observed_words": 362,
+        "ratio": 1.5404255319148936
+      },
+      {
+        "key": "root.#1.#1.#2.#2#47",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 304,
+        "ratio": 1.2936170212765958
+      },
+      {
+        "key": "root.#1.#1.#2.#2#43",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: sentiment",
+        "target_words": 235,
+        "observed_words": 249,
+        "ratio": 1.0595744680851065
+      },
+      {
+        "key": "root.#1.#2.#1.#1#4",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 577,
+        "ratio": 1.099047619047619
+      },
+      {
+        "key": "root.#1.#2.#1.#1#5",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 634,
+        "ratio": 1.2076190476190476
+      },
+      {
+        "key": "root.#1.#2.#1.#1#8",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 588,
+        "ratio": 1.12
+      },
+      {
+        "key": "root.#1.#2.#1.#1#7",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 682,
+        "ratio": 1.299047619047619
+      },
+      {
+        "key": "root.#1.#2.#1.#1#6",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 769,
+        "ratio": 1.4647619047619047
+      },
+      {
+        "key": "root.#1.#2.#1.#1#9",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: controversy",
+        "target_words": 525,
+        "observed_words": 525,
+        "ratio": 1.0
+      },
+      {
+        "key": "root.#1.#1.#2.#2#49",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 244,
+        "ratio": 1.0382978723404255
+      },
+      {
+        "key": "root.#1.#2.#1.#1#14",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 518,
+        "ratio": 0.9866666666666667
+      },
+      {
+        "key": "root.#1.#2.#1.#1#19",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 628,
+        "ratio": 1.1961904761904762
+      },
+      {
+        "key": "root.#1.#2.#1.#1#12",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: sentiment",
+        "target_words": 525,
+        "observed_words": 581,
+        "ratio": 1.1066666666666667
+      },
+      {
+        "key": "root.#1.#2.#1.#1#20",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 586,
+        "ratio": 1.1161904761904762
+      },
+      {
+        "key": "root.#1.#1.#2.#2#46",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 235,
+        "observed_words": 279,
+        "ratio": 1.1872340425531915
+      },
+      {
+        "key": "root.#1.#2.#1.#1#16",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 548,
+        "ratio": 1.0438095238095237
+      },
+      {
+        "key": "root.#1.#2.#1.#1#24",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: controversy",
+        "target_words": 525,
+        "observed_words": 638,
+        "ratio": 1.2152380952380952
+      },
+      {
+        "key": "root.#1.#2.#1.#1#21",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: controversy",
+        "target_words": 525,
+        "observed_words": 788,
+        "ratio": 1.500952380952381
+      },
+      {
+        "key": "root.#1.#2.#1.#1#28",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: controversy",
+        "target_words": 525,
+        "observed_words": 739,
+        "ratio": 1.4076190476190475
+      },
+      {
+        "key": "root.#1.#2.#1.#1#18",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 630,
+        "ratio": 1.2
+      },
+      {
+        "key": "root.#1.#2.#1.#1#27",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: politeness",
+        "target_words": 525,
+        "observed_words": 556,
+        "ratio": 1.059047619047619
+      },
+      {
+        "key": "root.#1.#2.#1.#1#36",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: controversy",
+        "target_words": 525,
+        "observed_words": 585,
+        "ratio": 1.1142857142857143
+      },
+      {
+        "key": "root.#1.#2.#1.#1#37",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 478,
+        "ratio": 0.9104761904761904
+      },
+      {
+        "key": "root.#1.#2.#1.#1#33",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 613,
+        "ratio": 1.1676190476190476
+      },
+      {
+        "key": "root.#1.#2.#1.#1#40",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 577,
+        "ratio": 1.099047619047619
+      },
+      {
+        "key": "root.#1.#2.#1.#1#38",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 724,
+        "ratio": 1.379047619047619
+      },
+      {
+        "key": "root.#1.#2.#1.#1#41",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: controversy",
+        "target_words": 525,
+        "observed_words": 545,
+        "ratio": 1.0380952380952382
+      },
+      {
+        "key": "root.#1.#2.#1.#1#11",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 514,
+        "ratio": 0.979047619047619
+      },
+      {
+        "key": "root.#1.#2.#1.#1#45",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: controversy",
+        "target_words": 525,
+        "observed_words": 611,
+        "ratio": 1.1638095238095238
+      },
+      {
+        "key": "root.#1.#2.#1.#1#30",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: controversy",
+        "target_words": 525,
+        "observed_words": 576,
+        "ratio": 1.0971428571428572
+      },
+      {
+        "key": "root.#1.#2.#1.#1#47",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 551,
+        "ratio": 1.0495238095238095
+      },
+      {
+        "key": "root.#1.#2.#1.#1#44",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: sentiment",
+        "target_words": 525,
+        "observed_words": 558,
+        "ratio": 1.062857142857143
+      },
+      {
+        "key": "root.#1.#2.#1.#1#50",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 730,
+        "ratio": 1.3904761904761904
+      },
+      {
+        "key": "root.#1.#2.#1.#1#43",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 696,
+        "ratio": 1.3257142857142856
+      },
+      {
+        "key": "root.#1.#2.#1.#1#48",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 592,
+        "ratio": 1.1276190476190475
+      },
+      {
+        "key": "root.#1.#2.#1.#2#4",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: controversy",
+        "target_words": 525,
+        "observed_words": 589,
+        "ratio": 1.121904761904762
+      },
+      {
+        "key": "root.#1.#2.#1.#2#10",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 469,
+        "ratio": 0.8933333333333333
+      },
+      {
+        "key": "root.#1.#2.#1.#1#46",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 613,
+        "ratio": 1.1676190476190476
+      },
+      {
+        "key": "root.#1.#2.#1.#2#16",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 537,
+        "ratio": 1.022857142857143
+      },
+      {
+        "key": "root.#1.#2.#1.#2#7",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: sarcasm",
+        "target_words": 525,
+        "observed_words": 582,
+        "ratio": 1.1085714285714285
+      },
+      {
+        "key": "root.#1.#2.#1.#2#19",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 519,
+        "ratio": 0.9885714285714285
+      },
+      {
+        "key": "root.#1.#2.#1.#2#20",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 499,
+        "ratio": 0.9504761904761905
+      },
+      {
+        "key": "root.#1.#2.#1.#2#18",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: sentiment",
+        "target_words": 525,
+        "observed_words": 609,
+        "ratio": 1.16
+      },
+      {
+        "key": "root.#1.#2.#1.#2#15",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 634,
+        "ratio": 1.2076190476190476
+      },
+      {
+        "key": "root.#1.#2.#1.#2#27",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: controversy",
+        "target_words": 525,
+        "observed_words": 574,
+        "ratio": 1.0933333333333333
+      },
+      {
+        "key": "root.#1.#2.#1.#2#5",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 520,
+        "ratio": 0.9904761904761905
+      },
+      {
+        "key": "root.#1.#2.#1.#2#32",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 508,
+        "ratio": 0.9676190476190476
+      },
+      {
+        "key": "root.#1.#2.#1.#2#36",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 626,
+        "ratio": 1.1923809523809523
+      },
+      {
+        "key": "root.#1.#2.#1.#2#33",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 674,
+        "ratio": 1.2838095238095237
+      },
+      {
+        "key": "root.#1.#2.#1.#2#40",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: controversy",
+        "target_words": 525,
+        "observed_words": 540,
+        "ratio": 1.0285714285714285
+      },
+      {
+        "key": "root.#1.#2.#1.#2#37",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 654,
+        "ratio": 1.2457142857142858
+      },
+      {
+        "key": "root.#1.#2.#1.#2#30",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 547,
+        "ratio": 1.041904761904762
+      },
+      {
+        "key": "root.#1.#2.#1.#2#43",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 585,
+        "ratio": 1.1142857142857143
+      },
+      {
+        "key": "root.#1.#2.#1.#2#45",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 644,
+        "ratio": 1.2266666666666666
+      },
+      {
+        "key": "root.#1.#2.#1.#2#47",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 622,
+        "ratio": 1.1847619047619047
+      },
+      {
+        "key": "root.#1.#2.#1.#2#48",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 553,
+        "ratio": 1.0533333333333332
+      },
+      {
+        "key": "root.#1.#2.#2.#1#1",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 643,
+        "ratio": 1.2247619047619047
+      },
+      {
+        "key": "root.#1.#2.#2.#1#2",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 454,
+        "ratio": 0.8647619047619047
+      },
+      {
+        "key": "root.#1.#2.#1.#2#50",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 544,
+        "ratio": 1.036190476190476
+      },
+      {
+        "key": "root.#1.#2.#2.#1#7",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: controversy",
+        "target_words": 525,
+        "observed_words": 662,
+        "ratio": 1.260952380952381
+      },
+      {
+        "key": "root.#1.#2.#1.#2#49",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: controversy",
+        "target_words": 525,
+        "observed_words": 672,
+        "ratio": 1.28
+      },
+      {
+        "key": "root.#1.#2.#2.#1#3",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 682,
+        "ratio": 1.299047619047619
+      },
+      {
+        "key": "root.#1.#2.#2.#1#13",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: controversy",
+        "target_words": 525,
+        "observed_words": 576,
+        "ratio": 1.0971428571428572
+      },
+      {
+        "key": "root.#1.#2.#2.#1#10",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 604,
+        "ratio": 1.1504761904761904
+      },
+      {
+        "key": "root.#1.#2.#2.#1#16",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 751,
+        "ratio": 1.4304761904761905
+      },
+      {
+        "key": "root.#1.#2.#2.#1#19",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 603,
+        "ratio": 1.1485714285714286
+      },
+      {
+        "key": "root.#1.#2.#1.#2#42",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 638,
+        "ratio": 1.2152380952380952
+      },
+      {
+        "key": "root.#1.#2.#2.#1#20",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 532,
+        "ratio": 1.0133333333333334
+      },
+      {
+        "key": "root.#1.#2.#2.#1#5",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 524,
+        "ratio": 0.9980952380952381
+      },
+      {
+        "key": "root.#1.#2.#2.#1#22",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 594,
+        "ratio": 1.1314285714285715
+      },
+      {
+        "key": "root.#1.#2.#2.#1#21",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 666,
+        "ratio": 1.2685714285714285
+      },
+      {
+        "key": "root.#1.#2.#2.#1#18",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 549,
+        "ratio": 1.0457142857142858
+      },
+      {
+        "key": "root.#1.#2.#2.#1#24",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: formality",
+        "target_words": 525,
+        "observed_words": 597,
+        "ratio": 1.1371428571428572
+      },
+      {
+        "key": "root.#1.#2.#2.#1#29",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 686,
+        "ratio": 1.3066666666666666
+      },
+      {
+        "key": "root.#1.#2.#2.#1#31",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 662,
+        "ratio": 1.260952380952381
+      },
+      {
+        "key": "root.#1.#2.#2.#1#28",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 596,
+        "ratio": 1.1352380952380952
+      },
+      {
+        "key": "root.#1.#2.#2.#1#35",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 661,
+        "ratio": 1.259047619047619
+      },
+      {
+        "key": "root.#1.#2.#2.#1#34",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 575,
+        "ratio": 1.0952380952380953
+      },
+      {
+        "key": "root.#1.#2.#2.#1#40",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 659,
+        "ratio": 1.2552380952380953
+      },
+      {
+        "key": "root.#1.#2.#2.#1#39",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 547,
+        "ratio": 1.041904761904762
+      },
+      {
+        "key": "root.#1.#2.#2.#1#36",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 549,
+        "ratio": 1.0457142857142858
+      },
+      {
+        "key": "root.#1.#2.#2.#1#44",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 505,
+        "ratio": 0.9619047619047619
+      },
+      {
+        "key": "root.#1.#2.#2.#1#42",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 678,
+        "ratio": 1.2914285714285714
+      },
+      {
+        "key": "root.#1.#2.#2.#1#45",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 613,
+        "ratio": 1.1676190476190476
+      },
+      {
+        "key": "root.#1.#2.#2.#1#50",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 630,
+        "ratio": 1.2
+      },
+      {
+        "key": "root.#1.#2.#2.#1#49",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 624,
+        "ratio": 1.1885714285714286
+      },
+      {
+        "key": "root.#1.#2.#2.#2#2",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: controversy",
+        "target_words": 525,
+        "observed_words": 750,
+        "ratio": 1.4285714285714286
+      },
+      {
+        "key": "root.#1.#2.#2.#2#8",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 693,
+        "ratio": 1.32
+      },
+      {
+        "key": "root.#1.#2.#2.#2#9",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 593,
+        "ratio": 1.1295238095238096
+      },
+      {
+        "key": "root.#1.#2.#2.#2#7",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 763,
+        "ratio": 1.4533333333333334
+      },
+      {
+        "key": "root.#1.#2.#2.#2#6",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 593,
+        "ratio": 1.1295238095238096
+      },
+      {
+        "key": "root.#1.#2.#2.#2#14",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 577,
+        "ratio": 1.099047619047619
+      },
+      {
+        "key": "root.#1.#2.#2.#2#15",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 793,
+        "ratio": 1.5104761904761905
+      },
+      {
+        "key": "root.#1.#2.#2.#1#46",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 709,
+        "ratio": 1.3504761904761904
+      },
+      {
+        "key": "root.#1.#2.#2.#2#21",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 546,
+        "ratio": 1.04
+      },
+      {
+        "key": "root.#1.#2.#2.#2#22",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: controversy",
+        "target_words": 525,
+        "observed_words": 555,
+        "ratio": 1.0571428571428572
+      },
+      {
+        "key": "root.#1.#2.#2.#2#24",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: nostalgia",
+        "target_words": 525,
+        "observed_words": 741,
+        "ratio": 1.4114285714285715
+      },
+      {
+        "key": "root.#1.#2.#2.#2#27",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 642,
+        "ratio": 1.2228571428571429
+      },
+      {
+        "key": "root.#1.#2.#2.#2#31",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 728,
+        "ratio": 1.3866666666666667
+      },
+      {
+        "key": "root.#1.#2.#2.#2#26",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: controversy",
+        "target_words": 525,
+        "observed_words": 817,
+        "ratio": 1.5561904761904761
+      },
+      {
+        "key": "root.#1.#2.#2.#2#33",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: tension",
+        "target_words": 525,
+        "observed_words": 727,
+        "ratio": 1.3847619047619049
+      },
+      {
+        "key": "root.#1.#2.#2.#2#32",
+        "date": "2026-11-15",
+        "reason": "parameter name leaked: controversy",
+        "target_words": 525,
+        "observed_words": 669,
+        "ratio": 1.2742857142857142
+      }
+    ]
+  },
+  "length_summary": {
+    "ratio_min": 0.8647619047619047,
+    "ratio_max": 1.8057142857142856,
+    "chars_min": 616,
+    "chars_max": 5177,
+    "words_min": 102,
+    "words_max": 948
+  }
+}

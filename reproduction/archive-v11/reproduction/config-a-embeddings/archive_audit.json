@@ -1,0 +1,43 @@
+{
+  "default42": {
+    "tree_id": "73756e66c6783006",
+    "tree_seed": 42,
+    "root_scale": 0.3,
+    "decay": 2.0,
+    "tree_attempt": 1,
+    "matched_records": 800,
+    "dimensions": 3072,
+    "leaf_count": 16,
+    "texts_per_leaf": 50,
+    "embedding_models_in_archive": {},
+    "sha256": "f38b7e98d0107ad573bab53aa191c6a79e55f57a1658636e46a69b4d31f9b981"
+  },
+  "default43": {
+    "tree_id": "606a95f376c57634",
+    "tree_seed": 43,
+    "root_scale": 0.3,
+    "decay": 2.0,
+    "tree_attempt": 1,
+    "matched_records": 800,
+    "dimensions": 3072,
+    "leaf_count": 16,
+    "texts_per_leaf": 50,
+    "embedding_models_in_archive": {},
+    "sha256": "ba1b9ee67bf4a3a21bd4b285e34dfca1b66d636cb6e9e5e0a7a739aa0546912c"
+  },
+  "configA": {
+    "tree_id": "c73f87b07f812ba0",
+    "tree_seed": 42,
+    "root_scale": 0.3,
+    "decay": 1.5,
+    "tree_attempt": 3,
+    "matched_records": 800,
+    "dimensions": 3072,
+    "leaf_count": 16,
+    "texts_per_leaf": 50,
+    "embedding_models_in_archive": {
+      "text-embedding-3-large": 800
+    },
+    "sha256": "04a820addfd50459edbc3b9f8c4e00f68cf0183359c21fc0d0f3e8128b6146fd"
+  }
+}
