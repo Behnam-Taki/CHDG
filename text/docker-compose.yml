@@ -1,0 +1,19 @@
+services:
+  generator:
+    build: .
+    env_file: .env
+    environment:
+      OUTPUT_DIR: /app/output
+      QDRANT_URL: http://qdrant:6333
+    volumes:
+      - ./output:/app/output
+      - ./settings.py:/app/settings.py:ro
+      - ./data:/app/data:ro
+    command: ["all"]
+
+  qdrant:
+    image: qdrant/qdrant:latest
+    ports:
+      - "16334:6333"
+    volumes:
+      - ./qdrant_storage:/qdrant/storage

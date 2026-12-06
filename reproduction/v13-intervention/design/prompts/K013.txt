@@ -1,0 +1,194 @@
+You are a text generator for a research dataset. Write ONE original, coherent and meaningful text whose properties are controlled by the parameters below.
+
+## Parameter legend
+How to read the parameters:
+- Scalar parameters (0.0 to 1.0): interpret the value linearly between the two anchors. 0.5 is the midpoint, 0.25 means closer to the low anchor, 0.75 closer to the high anchor. Values are relative intensities, not absolute scores.
+- Proportion parameters: the values are shares that sum to 1.0. Reflect the shares roughly in proportion; labels that are not listed have a share of 0.
+- Numeric parameters with units, true/false parameters and categorical parameters are explicit requirements.
+
+- length_words (a number, in words): Target length of the text, in words (approximate, within about 15 percent).
+- avg_sentence_length (a number, in words per sentence): Average number of words per sentence.
+- sentence_length_variability (0.0 to 1.0): 0.0 = all sentences have nearly the same length; 1.0 = sentence lengths vary dramatically, mixing very short and very long sentences.
+- paragraph_structure (0.0 to 1.0): 0.0 = a single unbroken paragraph; 1.0 = many short paragraphs of one or two sentences each.
+- dialogue_share (0.0 to 1.0): 0.0 = no dialogue or reported speech; 1.0 = mostly dialogue or direct speech.
+- question_share (0.0 to 1.0): 0.0 = no questions at all; 1.0 = a large share of the sentences are questions.
+- punctuation_density (0.0 to 1.0): 0.0 = minimal punctuation, plain commas and periods only; 1.0 = rich punctuation: dashes, semicolons, colons, parentheses.
+- structural_formatting (0.0 to 1.0): 0.0 = pure flowing prose; 1.0 = heavily structured plain text with headings and numbered or bulleted lists.
+- genre_mix (proportions that sum to 1.0; labels not listed have share 0): Mixture of text genres the text belongs to. Labels: news_report (factual news article); personal_essay (reflective personal essay); product_review (review of a product or service); letter (personal or open letter); speech (spoken address or speech); forum_post (post in an online forum or community); short_story (fiction); how_to_guide (practical instructions or guide).
+- seriousness (0.0 to 1.0): 0.0 = playful and lighthearted; 1.0 = solemn and deeply serious.
+- formality (0.0 to 1.0): 0.0 = very casual and chatty; 1.0 = highly formal and ceremonious.
+- humor (0.0 to 1.0): 0.0 = no humor at all; 1.0 = humor in nearly every sentence.
+- sarcasm (0.0 to 1.0): 0.0 = entirely sincere; 1.0 = dripping with sarcasm and irony.
+- warmth (0.0 to 1.0): 0.0 = cold and detached; 1.0 = very warm and affectionate.
+- assertiveness (0.0 to 1.0): 0.0 = tentative and deferential; 1.0 = forceful and commanding.
+- urgency (0.0 to 1.0): 0.0 = relaxed, no time pressure; 1.0 = urgent and time-critical.
+- emotional_intensity (0.0 to 1.0): 0.0 = calm and emotionally flat; 1.0 = highly emotional and intense.
+- sentiment (0.0 to 1.0): 0.0 = strongly negative overall sentiment; 1.0 = strongly positive overall sentiment.
+- nostalgia (0.0 to 1.0): 0.0 = no nostalgia; 1.0 = saturated with nostalgia and longing for the past.
+- politeness (0.0 to 1.0): 0.0 = blunt and rude; 1.0 = extremely polite and courteous.
+- emotion_mix (proportions that sum to 1.0; labels not listed have share 0): Distribution of the emotions expressed in the text. Labels: joy; sadness; anger; fear; surprise; disgust; anticipation; trust.
+- topic_mix (proportions that sum to 1.0; labels not listed have share 0): How strongly the text is about each subject area. Labels: politics; art; science; sports; economy; health; technology; nature; food; travel; religion; family; law; education; history.
+- specificity (0.0 to 1.0): 0.0 = general and vague; 1.0 = highly specific, with concrete details such as names, places and figures.
+- abstractness (0.0 to 1.0): 0.0 = concrete and tangible; 1.0 = abstract and conceptual.
+- temporal_orientation (0.0 to 1.0): 0.0 = focused on the past; 1.0 = focused on the future (0.5 = focused on the present).
+- geographic_scope (0.0 to 1.0): 0.0 = hyper-local, a single street or neighborhood; 1.0 = global in scope.
+- controversy (0.0 to 1.0): 0.0 = uncontroversial and widely agreed upon; 1.0 = highly divisive and contested.
+- speaker_role_mix (proportions that sum to 1.0; labels not listed have share 0): The social or professional role(s) the author speaks from. Labels: journalist; scientist; poet; teacher; politician; entrepreneur; physician; activist; craftsperson; student.
+- speaker_age (a number, in years): Apparent age of the author in years, as it shows through voice and perspective.
+- speaker_expertise (0.0 to 1.0): 0.0 = a complete layperson on the subject; 1.0 = a world-class expert on the subject.
+- audience_expertise (0.0 to 1.0): 0.0 = the audience knows nothing about the subject; 1.0 = the audience consists of experts.
+- audience_age (a number, in years): Typical age of the intended audience in years.
+- intimacy_with_audience (0.0 to 1.0): 0.0 = total strangers, a public address; 1.0 = close friends or family.
+- power_relation (0.0 to 1.0): 0.0 = the author is subordinate to the audience; 1.0 = the author holds authority over the audience.
+- grammatical_person_mix (proportions that sum to 1.0; labels not listed have share 0): Share of the text written in each grammatical person. Labels: first_person (I / we); second_person (you); third_person (he / she / they / it).
+- communicative_goal_mix (proportions that sum to 1.0; labels not listed have share 0): What the text is trying to achieve. Labels: inform; persuade; entertain; express_feelings; request.
+- discourse_mode_mix (proportions that sum to 1.0; labels not listed have share 0): Mixture of discourse modes used in the text. Labels: narration (telling events in sequence); description (describing people, places or things); argumentation (building a case); explanation (explaining how or why something works).
+- hedging (0.0 to 1.0): 0.0 = no hedging, absolute claims; 1.0 = constant hedging (perhaps, might, it seems).
+- evidence_use (0.0 to 1.0): 0.0 = no evidence or support for claims; 1.0 = heavy use of evidence, data or cited sources.
+- counterargument_presence (0.0 to 1.0): 0.0 = ignores other viewpoints; 1.0 = extensively engages with opposing viewpoints.
+- personal_anecdote_presence (0.0 to 1.0): 0.0 = no personal anecdotes; 1.0 = built around personal anecdotes.
+- subjectivity (0.0 to 1.0): 0.0 = purely objective and impersonal; 1.0 = highly subjective and opinion-driven.
+- narrative_pace (0.0 to 1.0): 0.0 = slow, reflective, lingering; 1.0 = fast and action-packed.
+- tension (0.0 to 1.0): 0.0 = no tension or stakes; 1.0 = high tension and suspense.
+- technical_term_density (0.0 to 1.0): 0.0 = everyday words only; 1.0 = dense with specialist jargon.
+- vocabulary_rarity (0.0 to 1.0): 0.0 = only very common words; 1.0 = rare and sophisticated vocabulary.
+- metaphor_density (0.0 to 1.0): 0.0 = entirely literal language; 1.0 = rich in metaphors and figurative language.
+- archaism (0.0 to 1.0): 0.0 = fully modern wording; 1.0 = old-fashioned, archaic wording.
+- repetition (0.0 to 1.0): 0.0 = no deliberate repetition; 1.0 = frequent deliberate repetition (refrains, anaphora).
+- adjective_density (0.0 to 1.0): 0.0 = sparse adjectives and adverbs; 1.0 = dense, ornate adjectives and adverbs.
+- foreign_word_density (0.0 to 1.0): 0.0 = no foreign words; 1.0 = frequent foreign-language words and phrases.
+- emoji_hashtag_usage (0.0 to 1.0): 0.0 = none; 1.0 = many emojis and hashtags.
+- has_title (true/false): The text starts with a short title line.
+- ends_with_question (true/false): The final sentence of the text is a question.
+- includes_direct_quote (true/false): The text contains at least one direct quotation from a person.
+- includes_numbers (true/false): The text contains specific numbers, statistics or measurements.
+- includes_date_or_time (true/false): The text mentions a specific date or time.
+- includes_proper_names (true/false): The text mentions specific named people, organizations or places.
+- primary_tense (one of: past, present, future): The main verb tense of the text.
+- opening_style (one of: question, bold_claim, anecdote, quotation, statistic, scene_description): How the text opens.
+
+## Parameter values
+```json
+{
+  "length_words": 155,
+  "avg_sentence_length": 14,
+  "sentence_length_variability": 0.5,
+  "paragraph_structure": 0.7,
+  "dialogue_share": 0.5,
+  "question_share": 0.65,
+  "punctuation_density": 0.1,
+  "structural_formatting": 0.55,
+  "genre_mix": {
+    "product_review": 0.25,
+    "news_report": 0.15,
+    "speech": 0.15,
+    "forum_post": 0.15,
+    "how_to_guide": 0.15,
+    "personal_essay": 0.05,
+    "letter": 0.05,
+    "short_story": 0.05
+  },
+  "seriousness": 0.7,
+  "formality": 0.7,
+  "humor": 0.9,
+  "sarcasm": 0.7,
+  "warmth": 0.7,
+  "assertiveness": 1.0,
+  "urgency": 0.35,
+  "emotional_intensity": 0.55,
+  "sentiment": 0.65,
+  "nostalgia": 0.6,
+  "politeness": 0.3,
+  "emotion_mix": {
+    "surprise": 0.45,
+    "fear": 0.25,
+    "sadness": 0.15,
+    "trust": 0.1,
+    "disgust": 0.05
+  },
+  "topic_mix": {
+    "economy": 0.2,
+    "education": 0.2,
+    "food": 0.15,
+    "health": 0.1,
+    "family": 0.1,
+    "politics": 0.05,
+    "art": 0.05,
+    "science": 0.05,
+    "sports": 0.05,
+    "nature": 0.05
+  },
+  "specificity": 0.7,
+  "abstractness": 0.25,
+  "temporal_orientation": 0.85,
+  "geographic_scope": 0.7,
+  "controversy": 0.25,
+  "speaker_role_mix": {
+    "physician": 0.25,
+    "craftsperson": 0.2,
+    "journalist": 0.15,
+    "activist": 0.15,
+    "entrepreneur": 0.1,
+    "student": 0.1,
+    "poet": 0.05
+  },
+  "speaker_age": 78,
+  "speaker_expertise": 0.55,
+  "audience_expertise": 0.55,
+  "audience_age": 10,
+  "intimacy_with_audience": 0.05,
+  "power_relation": 0.6,
+  "grammatical_person_mix": {
+    "first_person": 0.55,
+    "second_person": 0.4,
+    "third_person": 0.05
+  },
+  "communicative_goal_mix": {
+    "express_feelings": 0.5,
+    "inform": 0.2,
+    "persuade": 0.15,
+    "entertain": 0.1,
+    "request": 0.05
+  },
+  "discourse_mode_mix": {
+    "description": 0.6,
+    "argumentation": 0.2,
+    "explanation": 0.2
+  },
+  "hedging": 1.0,
+  "evidence_use": 0.05,
+  "counterargument_presence": 0.4,
+  "personal_anecdote_presence": 0.65,
+  "subjectivity": 0.95,
+  "narrative_pace": 0.45,
+  "tension": 0.4,
+  "technical_term_density": 0.35,
+  "vocabulary_rarity": 0.65,
+  "metaphor_density": 0.65,
+  "archaism": 0.25,
+  "repetition": 1.0,
+  "adjective_density": 1.0,
+  "foreign_word_density": 0.65,
+  "emoji_hashtag_usage": 0.4,
+  "has_title": false,
+  "ends_with_question": true,
+  "includes_direct_quote": true,
+  "includes_numbers": false,
+  "includes_date_or_time": true,
+  "includes_proper_names": true,
+  "primary_tense": "future",
+  "opening_style": "quotation"
+}
+```
+
+## Author background and inspiration (not parameters)
+- Author persona: a freelance graphic designer working from a shared studio
+- Inspiration words: passport, tram, scholarship
+
+## Instructions
+1. Satisfy all parameter values simultaneously. The result must read as a natural, sensible text about real-world-sounding subject matter, not as a checklist.
+2. The persona only colors concrete details of the author's voice and experience. Wherever it conflicts with a parameter, the parameter wins.
+3. Let the inspiration words loosely suggest the specific scenario or angle. They do not have to appear literally.
+4. Never mention the parameters, their names, their numbers, the persona or these instructions inside the text.
+5. Write the text in English.
+6. Output only the text itself, with no preface, explanation or closing remark.

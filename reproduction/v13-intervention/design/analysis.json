@@ -1,0 +1,279 @@
+{
+  "model": "cursor/grok-4.6/medium/fast=false",
+  "controls": {
+    "length_words": {
+      "proxy": "word count",
+      "pairs": 10,
+      "failed_pairs": 0,
+      "mean_low": 77.1,
+      "mean_high": 398.4,
+      "mean_difference": 321.3,
+      "pairs_in_expected_direction": 10,
+      "ties": 0,
+      "differences": [
+        308,
+        270,
+        282,
+        333,
+        294,
+        352,
+        299,
+        383,
+        345,
+        347
+      ],
+      "p_exact_two_sided": 0.001953125,
+      "p_holm": 0.015625
+    },
+    "ends_with_question": {
+      "proxy": "ends with '?'",
+      "pairs": 10,
+      "failed_pairs": 0,
+      "mean_low": 0.0,
+      "mean_high": 0.5,
+      "mean_difference": 0.5,
+      "pairs_in_expected_direction": 5,
+      "ties": 5,
+      "differences": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "p_exact_two_sided": 0.0625,
+      "p_holm": 0.0625
+    },
+    "has_title": {
+      "proxy": "title line present",
+      "pairs": 10,
+      "failed_pairs": 0,
+      "mean_low": 0.1,
+      "mean_high": 0.8,
+      "mean_difference": 0.7,
+      "pairs_in_expected_direction": 7,
+      "ties": 3,
+      "differences": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "p_exact_two_sided": 0.015625,
+      "p_holm": 0.03125
+    },
+    "includes_numbers": {
+      "proxy": "digit tokens per 100 words",
+      "pairs": 10,
+      "failed_pairs": 0,
+      "mean_low": 0.0,
+      "mean_high": 3.749741382616881,
+      "mean_difference": 3.749741382616881,
+      "pairs_in_expected_direction": 10,
+      "ties": 0,
+      "differences": [
+        5.2631578947368425,
+        3.658536585365854,
+        3.0303030303030303,
+        3.125,
+        2.816901408450704,
+        7.407407407407407,
+        4.0,
+        3.888888888888889,
+        4.054054054054054,
+        0.25316455696202533
+      ],
+      "p_exact_two_sided": 0.001953125,
+      "p_holm": 0.015625
+    },
+    "hedging": {
+      "proxy": "hedge words per 100 words",
+      "pairs": 10,
+      "failed_pairs": 0,
+      "mean_low": 0.17509234011724054,
+      "mean_high": 2.8333272075403366,
+      "mean_difference": 2.6582348674230962,
+      "pairs_in_expected_direction": 10,
+      "ties": 0,
+      "differences": [
+        2.1531100478468903,
+        3.278688524590164,
+        3.076923076923077,
+        2.39806704922984,
+        3.7037037037037037,
+        1.1545912437039907,
+        1.4766081871345027,
+        2.611940298507463,
+        2.832612646487435,
+        3.896103896103896
+      ],
+      "p_exact_two_sided": 0.001953125,
+      "p_holm": 0.015625
+    },
+    "archaism": {
+      "proxy": "archaic words per 100 words",
+      "pairs": 10,
+      "failed_pairs": 0,
+      "mean_low": 0.0,
+      "mean_high": 1.3132099346996995,
+      "mean_difference": 1.3132099346996995,
+      "pairs_in_expected_direction": 9,
+      "ties": 1,
+      "differences": [
+        0.28328611898017,
+        0.0,
+        0.5319148936170213,
+        0.26246719160104987,
+        1.2820512820512822,
+        2.904564315352697,
+        0.5524861878453039,
+        0.42016806722689076,
+        6.25,
+        0.6451612903225806
+      ],
+      "p_exact_two_sided": 0.00390625,
+      "p_holm": 0.015625
+    },
+    "question_share": {
+      "proxy": "share of sentences ending '?'",
+      "pairs": 10,
+      "failed_pairs": 0,
+      "mean_low": 0.16357142857142856,
+      "mean_high": 0.7728320802005013,
+      "mean_difference": 0.6092606516290726,
+      "pairs_in_expected_direction": 10,
+      "ties": 0,
+      "differences": [
+        0.9473684210526315,
+        0.6000000000000001,
+        0.48214285714285715,
+        0.39999999999999997,
+        0.75,
+        0.45833333333333337,
+        0.55,
+        0.8333333333333334,
+        0.5,
+        0.5714285714285714
+      ],
+      "p_exact_two_sided": 0.001953125,
+      "p_holm": 0.015625
+    },
+    "emoji_hashtag_usage": {
+      "proxy": "emoji and hashtags per 100 words",
+      "pairs": 10,
+      "failed_pairs": 0,
+      "mean_low": 0.49789295064660816,
+      "mean_high": 4.488252005352588,
+      "mean_difference": 3.99035905470598,
+      "pairs_in_expected_direction": 10,
+      "ties": 0,
+      "differences": [
+        4.651162790697675,
+        5.824255628177196,
+        4.297315587638169,
+        4.034582132564841,
+        3.113553113553114,
+        2.3943800514779414,
+        6.1253561253561255,
+        1.7875339343637453,
+        5.974025974025974,
+        1.7014252092050208
+      ],
+      "p_exact_two_sided": 0.001953125,
+      "p_holm": 0.015625
+    }
+  },
+  "cross_effects": {
+    "length_words": {
+      "length_words": 321.3,
+      "ends_with_question": 0.3,
+      "has_title": 0.0,
+      "includes_numbers": -1.1264227837998009,
+      "hedging": -2.59858447195034,
+      "archaism": -0.3835945399393327,
+      "question_share": -0.10959990371755075,
+      "emoji_hashtag_usage": -2.368820781793851
+    },
+    "ends_with_question": {
+      "length_words": 3.1,
+      "ends_with_question": 0.5,
+      "has_title": -0.1,
+      "includes_numbers": 0.9027971129834782,
+      "hedging": 0.9900887100418252,
+      "archaism": -0.05377503866417941,
+      "question_share": -0.03444648477647295,
+      "emoji_hashtag_usage": -0.1003627564407176
+    },
+    "has_title": {
+      "length_words": -2.7,
+      "ends_with_question": -0.1,
+      "has_title": 0.7,
+      "includes_numbers": 0.04966592294802945,
+      "hedging": 0.04130436086580114,
+      "archaism": -0.07383591611492404,
+      "question_share": 0.11068004784422236,
+      "emoji_hashtag_usage": -0.2869181292397502
+    },
+    "includes_numbers": {
+      "length_words": -4.6,
+      "ends_with_question": 0.1,
+      "has_title": 0.0,
+      "includes_numbers": 3.749741382616881,
+      "hedging": 0.9926143544314652,
+      "archaism": 0.05139622161440114,
+      "question_share": -0.09866276012320638,
+      "emoji_hashtag_usage": 0.4832514613467245
+    },
+    "hedging": {
+      "length_words": 3.4,
+      "ends_with_question": -0.2,
+      "has_title": 0.1,
+      "includes_numbers": 0.25117900566661705,
+      "hedging": 2.6582348674230962,
+      "archaism": -0.03583228661368121,
+      "question_share": -0.06281671902637531,
+      "emoji_hashtag_usage": -0.05315343878190759
+    },
+    "archaism": {
+      "length_words": 2.2,
+      "ends_with_question": -0.4,
+      "has_title": -0.1,
+      "includes_numbers": -0.3747432435718207,
+      "hedging": -1.5230967398242574,
+      "archaism": 1.3132099346996995,
+      "question_share": 0.07817648204944827,
+      "emoji_hashtag_usage": 0.14852997557574527
+    },
+    "question_share": {
+      "length_words": -4.2,
+      "ends_with_question": -0.3,
+      "has_title": 0.0,
+      "includes_numbers": -0.2508062241748864,
+      "hedging": -1.4016350880710629,
+      "archaism": 0.0,
+      "question_share": 0.6092606516290726,
+      "emoji_hashtag_usage": 0.1378621699483761
+    },
+    "emoji_hashtag_usage": {
+      "length_words": 11.4,
+      "ends_with_question": -0.1,
+      "has_title": 0.0,
+      "includes_numbers": 0.3127212589136893,
+      "hedging": 0.2680886201335547,
+      "archaism": 0.15988847568571718,
+      "question_share": -0.023315046721867856,
+      "emoji_hashtag_usage": 3.99035905470598
+    }
+  }
+}
